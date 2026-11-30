@@ -648,7 +648,7 @@ async function loadWants() {
   const profile = me;
   const sequence = ++loadSequence;
   const [wr, pr, cr] = await Promise.all([
-    sb.from("wants").select("*,profiles(nickname)").order("created_at"),
+    sb.from("wants").select("*,profiles(nickname)").order("created_at").order("id"),
     sb.from("products").select("id,category,name").order("id"),
     sb.from("categories").select("id,label").order("position").order("label")
   ]);
@@ -1312,15 +1312,18 @@ function renderGroup() {
   const box = $("group-list");
   const labels = new Map(categories.map((cat) => [cat.id, cat.label]));
   const groups = new Map();
+  // Las búsquedas llegan ordenadas de la más antigua a la más reciente.
   for (const want of wants) {
     if (want.status !== "open") continue;
     const lookup = productKey(want.category, want.item);
     const model = catalogModelForWant(want);
     const key = model?.key || lookup;
     if (!groups.has(key)) groups.set(key, { model, want, people: new Map() });
+    const { people } = groups.get(key);
+    if (people.has(want.user_id)) continue;
     const own = want.user_id === me.id;
     const name = own ? displayName(me.nickname) + " (tú)" : displayName(want.profiles?.nickname || "Miembro del grupo");
-    groups.get(key).people.set(want.user_id, { name, own, want });
+    people.set(want.user_id, { name, own, want });
   }
 
   $("group-count").textContent = groups.size === 1 ? "1 modelo buscado" : groups.size + " modelos buscados";
@@ -1332,9 +1335,10 @@ function renderGroup() {
   }
   for (const { model, want, people } of [...groups.values()].sort((a, b) =>
     b.people.size - a.people.size || (a.model?.name || a.want.item).localeCompare(b.model?.name || b.want.item, "es"))) {
-    const names = [...people.values()].sort((a, b) => a.name.localeCompare(b.name, "es"));
-    const chips = h("div", { class: "chips" }, ...names.map(({ name, own }) =>
-      h("span", { class: own ? "chip mine" : "chip" }, name)));
+    const names = [...people.values()];
+    const chips = h("div", { class: "chips" }, ...names.map(({ name, own }, index) =>
+      h("span", { class: own ? "chip mine" : "chip" },
+        (index + 1) + ". " + name + (index === 0 ? " · Prioridad" : ""))));
     const ownWant = people.get(me.id)?.want;
     chips.append(ownWant
       ? withdrawButton(ownWant)
