@@ -3,8 +3,8 @@
   "short_name": "Hot Wheels",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f7f3fb",
-  "theme_color": "#08b52b",
+  "background_color": "#f4f8f2",
+  "theme_color": "#08752a",
   "icons": [
     {
       "src": "assets/app-icon-192.png",
