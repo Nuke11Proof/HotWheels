@@ -1,6 +1,6 @@
 {
-  "name": "Lista Hot Wheels",
-  "short_name": "Hot Wheels",
+  "name": "HotWheels List",
+  "short_name": "HotWheels List",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f8f2",
