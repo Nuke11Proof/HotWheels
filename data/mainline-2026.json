@@ -1,1558 +1,257 @@
 [
-  {
-    "number": 1,
-    "name": "Mazda MX-5 Miata",
-    "series": "HW Dream Garage",
-    "image": "assets/fotos/2026/mazdamx5miata.webp"
-  },
-  {
-    "number": 2,
-    "name": "'16 Lamborghini Centenario Roadster",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/16lamborghinicentenarioroadster.webp"
-  },
-  {
-    "number": 3,
-    "name": "Gordon Murray Automotive T.33",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/gordonmurrayautomotivet33.webp"
-  },
-  {
-    "number": 4,
-    "name": "Batmobile (The Batman)",
-    "series": "Batman"
-  },
-  {
-    "number": 5,
-    "name": "Pass 'n Go",
-    "series": "Drop Tops",
-    "image": "assets/fotos/2026/passngo.webp"
-  },
-  {
-    "number": 6,
-    "name": "RD-06",
-    "series": "X-Raycers",
-    "image": "assets/fotos/2026/rd06.webp"
-  },
-  {
-    "number": 7,
-    "name": "Solar Reflex",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/solarreflex.webp"
-  },
-  {
-    "number": 8,
-    "name": "Ford Mustang Mach-E 1400",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/fordmustangmache1400.webp"
-  },
-  {
-    "number": 9,
-    "name": "'87 Buick Regal GNX",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/87buickregalgnx.webp"
-  },
-  {
-    "number": 10,
-    "name": "'20 Ford Mustang Shelby GT500",
-    "series": "Nightspeed"
-  },
-  {
-    "number": 11,
-    "name": "'18 Honda Civic Type R",
-    "series": "Nightspeed"
-  },
-  {
-    "number": 12,
-    "name": "Carbonator",
-    "series": "Experimotors",
-    "image": "assets/fotos/2026/carbonator.webp"
-  },
-  {
-    "number": 13,
-    "name": "Drift-Ender",
-    "series": "Truckin' Along",
-    "image": "assets/fotos/2026/driftender.webp"
-  },
-  {
-    "number": 14,
-    "name": "'20 Jeep Gladiator",
-    "series": "Truckin' Along",
-    "image": "assets/fotos/2026/20jeepgladiator.webp"
-  },
-  {
-    "number": 15,
-    "name": "Porsche 911 Carrera T",
-    "series": "Factory Fresh",
-    "image": "assets/fotos/2026/porsche911carrerat.webp"
-  },
-  {
-    "number": 16,
-    "name": "Maserati Shamal",
-    "series": "Factory Fresh",
-    "image": "assets/fotos/2026/maseratishamal.webp"
-  },
-  {
-    "number": 17,
-    "name": "Bounce'n Bass",
-    "series": "Layin' Low",
-    "image": "assets/fotos/2026/bouncenbass.webp"
-  },
-  {
-    "number": 18,
-    "name": "Deora II",
-    "series": "HW Fan Driven",
-    "image": "assets/fotos/2026/deoraii.webp"
-  },
-  {
-    "number": 19,
-    "name": "Rodger Dodger",
-    "series": "HW Fan Driven",
-    "image": "assets/fotos/2026/rodgerdodger.webp"
-  },
-  {
-    "number": 20,
-    "name": "McLaren Formula 1 Team",
-    "series": "Formula 1",
-    "image": "assets/fotos/2026/mclarenformula1team.webp"
-  },
-  {
-    "number": 21,
-    "name": "Barbie Dream Camper",
-    "series": "Mattel",
-    "image": "assets/fotos/2026/barbiedreamcamper.webp"
-  },
-  {
-    "number": 22,
-    "name": "Instant Boost",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/instantboost.webp"
-  },
-  {
-    "number": 23,
-    "name": "'69 Dodge Charger Daytona",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/69dodgechargerdaytona.webp"
-  },
-  {
-    "number": 24,
-    "name": "Track Ripper",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/trackripper.webp"
-  },
-  {
-    "number": 25,
-    "name": "McMurtry Spéirling",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/mcmurtryspirling.webp"
-  },
-  {
-    "number": 26,
-    "name": "Pagani Zonda Cinque",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/paganizondacinque.webp"
-  },
-  {
-    "number": 27,
-    "name": "Optimus Prime",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/optimusprime.webp"
-  },
-  {
-    "number": 28,
-    "name": "HW K.I.T.T. Concept",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/hwkittconcept.webp"
-  },
-  {
-    "number": 29,
-    "name": "'92 Dodge Viper RT/10",
-    "series": "Drop Tops",
-    "image": "assets/fotos/2026/92dodgeviperrt10.webp"
-  },
-  {
-    "number": 30,
-    "name": "X-Steam",
-    "series": "X-Raycers",
-    "image": "assets/fotos/2026/xsteam.webp"
-  },
-  {
-    "number": 31,
-    "name": "La Liebre",
-    "series": "HW Dream Garage",
-    "image": "assets/fotos/2026/laliebre.webp"
-  },
-  {
-    "number": 32,
-    "name": "5 Alarm",
-    "series": "HW Heavyweights",
-    "image": "assets/fotos/2026/5alarm.webp"
-  },
-  {
-    "number": 33,
-    "name": "Haulerback",
-    "series": "HW Heavyweights",
-    "image": "assets/fotos/2026/haulerback.webp"
-  },
-  {
-    "number": 34,
-    "name": "Porsche Taycan Turbo S",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/porschetaycanturbos.webp"
-  },
-  {
-    "number": 35,
-    "name": "Wattzup",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/wattzup.webp"
-  },
-  {
-    "number": 36,
-    "name": "'70 Dodge Hemi Challenger",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/70dodgehemichallenger.webp"
-  },
-  {
-    "number": 37,
-    "name": "Cupra e-Racer",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/cupraeracer.webp"
-  },
-  {
-    "number": 38,
-    "name": "24/Seven",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/24seven.webp"
-  },
-  {
-    "number": 39,
-    "name": "Roller Toaster",
-    "series": "Experimotors",
-    "image": "assets/fotos/2026/rollertoaster.webp"
-  },
-  {
-    "number": 40,
-    "name": "HW Braille Racer - Twin Mill",
-    "series": "HW All Drivers Welcome"
-  },
-  {
-    "number": 41,
-    "name": "Ferrari SF90 Stradale",
-    "series": "Ferrari",
-    "image": "assets/fotos/2026/ferrarisf90stradale.webp"
-  },
-  {
-    "number": 42,
-    "name": "'83 Chevy Silverado",
-    "series": "Truckin' Along",
-    "image": "assets/fotos/2026/83chevysilverado.webp"
-  },
-  {
-    "number": 43,
-    "name": "Ford Mustang GTD",
-    "series": "Factory Fresh",
-    "image": "assets/fotos/2026/fordmustanggtd.webp"
-  },
-  {
-    "number": 44,
-    "name": "'59 Chevy Impala",
-    "series": "Layin' Low",
-    "image": "assets/fotos/2026/59chevyimpala.webp"
-  },
-  {
-    "number": 45,
-    "name": "'47 Chevy Fleetline",
-    "series": "Layin' Low",
-    "image": "assets/fotos/2026/47chevyfleetline.webp"
-  },
-  {
-    "number": 46,
-    "name": "Purple Passion",
-    "series": "HW Fan Driven",
-    "image": "assets/fotos/2026/purplepassion.webp"
-  },
-  {
-    "number": 47,
-    "name": "High-Tail Chaser",
-    "series": "HW Mods",
-    "image": "assets/fotos/2026/hightailchaser.webp"
-  },
-  {
-    "number": 48,
-    "name": "Monster High Ghoul Mobile",
-    "series": "Mattel",
-    "image": "assets/fotos/2026/monsterhighghoulmobile.webp"
-  },
-  {
-    "number": 49,
-    "name": "Quick Chat",
-    "series": "Mattel",
-    "image": "assets/fotos/2026/quickchat.webp"
-  },
-  {
-    "number": 50,
-    "name": "Bugatti Bolide",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/bugattibolide.webp"
-  },
-  {
-    "number": 51,
-    "name": "The Dark Knight Batmobile",
-    "series": "Batman",
-    "image": "assets/fotos/2026/thedarkknightbatmobile.webp"
-  },
-  {
-    "number": 52,
-    "name": "Porsche 911 Turbo Cabriolet",
-    "series": "Drop Tops",
-    "image": "assets/fotos/2026/porsche911turbocabriolet.webp"
-  },
-  {
-    "number": 53,
-    "name": "'69 Chevelle",
-    "series": "X-Raycers",
-    "image": "assets/fotos/2026/69chevelle.webp"
-  },
-  {
-    "number": 54,
-    "name": "Donut Drifter",
-    "series": "Sweet Rides",
-    "image": "assets/fotos/2026/donutdrifter.webp"
-  },
-  {
-    "number": 55,
-    "name": "Dessert Drifter",
-    "series": "Sweet Rides",
-    "image": "assets/fotos/2026/dessertdrifter.webp"
-  },
-  {
-    "number": 56,
-    "name": "'67 Camaro",
-    "series": "HW Dream Garage",
-    "image": "assets/fotos/2026/67camaro.webp"
-  },
-  {
-    "number": 57,
-    "name": "Raijin Express",
-    "series": "HW Heavyweights",
-    "image": "assets/fotos/2026/raijinexpress.webp"
-  },
-  {
-    "number": 58,
-    "name": "Electro Silhouette",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/electrosilhouette.webp"
-  },
-  {
-    "number": 59,
-    "name": "Lucid Air",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/lucidair.webp"
-  },
-  {
-    "number": 60,
-    "name": "Toyota Prius Custom",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/toyotapriuscustom.webp"
-  },
-  {
-    "number": 61,
-    "name": "Mazda RX-7",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/mazdarx7.webp"
-  },
-  {
-    "number": 62,
-    "name": "Ferrari 365 GTB4 Competizione",
-    "series": "Ferrari",
-    "image": "assets/fotos/2026/ferrari365gtb4competizione.webp"
-  },
-  {
-    "number": 63,
-    "name": "Ferrari F40 Competizione",
-    "series": "Ferrari",
-    "image": "assets/fotos/2026/ferrarif40competizione.webp"
-  },
-  {
-    "number": 64,
-    "name": "Mercedes-Benz Unimog 1300L",
-    "series": "Truckin' Along",
-    "image": "assets/fotos/2026/mercedesbenzunimog1300l.webp"
-  },
-  {
-    "number": 65,
-    "name": "Drift Box",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/driftbox.webp"
-  },
-  {
-    "number": 66,
-    "name": "'17 Audi RS 6 Avant",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/17audirs6avant.webp"
-  },
-  {
-    "number": 67,
-    "name": "Lotus Cortina",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/lotuscortina.webp"
-  },
-  {
-    "number": 68,
-    "name": "Visa Cash App Racing Bulls Formula One Team",
-    "series": "Formula 1",
-    "image": "assets/fotos/2026/visacashappracingbullsformulaoneteam.webp"
-  },
-  {
-    "number": 69,
-    "name": "Volvo 240 Drift Wagon",
-    "series": "HW Mods",
-    "image": "assets/fotos/2026/volvo240driftwagon.webp"
-  },
-  {
-    "number": 70,
-    "name": "Decidedly Go",
-    "series": "Mattel",
-    "image": "assets/fotos/2026/decidedlygo.webp"
-  },
-  {
-    "number": 71,
-    "name": "Austin Mini Cooper S",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/austinminicoopers.webp"
-  },
-  {
-    "number": 72,
-    "name": "Datsun 240Z",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/datsun240z.webp"
-  },
-  {
-    "number": 73,
-    "name": "BMW M4 GT3",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/bmwm4gt3.webp"
-  },
-  {
-    "number": 74,
-    "name": "McLaren W1",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/mclarenw1.webp"
-  },
-  {
-    "number": 75,
-    "name": "X-cceleron",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/xcceleron.webp"
-  },
-  {
-    "number": 76,
-    "name": "'76 Chevy Chevette",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/76chevychevette.webp"
-  },
-  {
-    "number": 77,
-    "name": "Supercharged",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/supercharged.webp"
-  },
-  {
-    "number": 78,
-    "name": "Hako Type D",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/hakotyped.webp"
-  },
-  {
-    "number": 79,
-    "name": "Hoto Roto",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/hotoroto.webp"
-  },
-  {
-    "number": 80,
-    "name": "Kei Swap",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/keiswap.webp"
-  },
-  {
-    "number": 81,
-    "name": "Hot Wheengs",
-    "series": "X-Raycers",
-    "image": "assets/fotos/2026/hotwheengs.webp"
-  },
-  {
-    "number": 82,
-    "name": "Birthday Burner",
-    "series": "Sweet Rides",
-    "image": "assets/fotos/2026/birthdayburner.webp"
-  },
-  {
-    "number": 83,
-    "name": "Rapid Pulse",
-    "series": "HW Heavyweights",
-    "image": "assets/fotos/2026/rapidpulse.webp"
-  },
-  {
-    "number": 84,
-    "name": "Polestar TRX",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/polestartrx.webp"
-  },
-  {
-    "number": 85,
-    "name": "Voltage Spike",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/voltagespike.webp"
-  },
-  {
-    "number": 86,
-    "name": "VW ID. Buzz Bomb",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/vwidbuzzbomb.webp"
-  },
-  {
-    "number": 87,
-    "name": "Cruise Bruiser",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/cruisebruiser.webp"
-  },
-  {
-    "number": 88,
-    "name": "Nissan Skyline 2000 GT-R",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/nissanskyline2000gtr.webp"
-  },
-  {
-    "number": 89,
-    "name": "1985 Honda CR-X",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/1985hondacrx.webp"
-  },
-  {
-    "number": 90,
-    "name": "'16 Cadillac ATS-V R",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/16cadillacatsvr.webp"
-  },
-  {
-    "number": 91,
-    "name": "LB-WORKS Lamborghini Huracán Coupé",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/lbworkslamborghinihuracncoup.webp"
-  },
-  {
-    "number": 92,
-    "name": "Feline Lucky",
-    "series": "Experimotors",
-    "image": "assets/fotos/2026/felinelucky.webp"
-  },
-  {
-    "number": 93,
-    "name": "Coupé Clip",
-    "series": "Experimotors",
-    "image": "assets/fotos/2026/coupclip.webp"
-  },
-  {
-    "number": 94,
-    "name": "Ferrari 12Cilindri",
-    "series": "Ferrari",
-    "image": "assets/fotos/2026/ferrari12cilindri.webp"
-  },
-  {
-    "number": 95,
-    "name": "'64 Impala",
-    "series": "Layin' Low",
-    "image": "assets/fotos/2026/64impala.webp"
-  },
-  {
-    "number": 96,
-    "name": "El Segundo Coupe",
-    "series": "HW Fan Driven",
-    "image": "assets/fotos/2026/elsegundocoupe.webp"
-  },
-  {
-    "number": 97,
-    "name": "Corvette Grand Sport",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/corvettegrandsport.webp"
-  },
-  {
-    "number": 98,
-    "name": "'96 Porsche Carrera",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/96porschecarrera.webp"
-  },
-  {
-    "number": 99,
-    "name": "Renault Espace F1",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/renaultespacef1.webp"
-  },
-  {
-    "number": 100,
-    "name": "Twin Dorado",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/twindorado.webp"
-  },
-  {
-    "number": 101,
-    "name": "'17 Pagani Huayra Roadster",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/17paganihuayraroadster.webp"
-  },
-  {
-    "number": 102,
-    "name": "Pass'n Gasser",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/passngasser.webp"
-  },
-  {
-    "number": 103,
-    "name": "Eggshelleracer",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/eggshelleracer.webp"
-  },
-  {
-    "number": 104,
-    "name": "'68 Dodge Dart",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/68dodgedart.webp"
-  },
-  {
-    "number": 105,
-    "name": "'85 Honda City Turbo II",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/85hondacityturboii.webp"
-  },
-  {
-    "number": 106,
-    "name": "Mazda RX-3",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/mazdarx3.webp"
-  },
-  {
-    "number": 107,
-    "name": "1966 Bat Boat",
-    "series": "Batman",
-    "image": "assets/fotos/2026/1966batboat.webp"
-  },
-  {
-    "number": 108,
-    "name": "The Simpsons Family Car",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/thesimpsonsfamilycar.webp"
-  },
-  {
-    "number": 109,
-    "name": "Time Shifter",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/timeshifter.webp"
-  },
-  {
-    "number": 110,
-    "name": "'70 Chevelle SS Wagon",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/70chevellesswagon.webp"
-  },
-  {
-    "number": 111,
-    "name": "Long Bloc",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/longbloc.webp"
-  },
-  {
-    "number": 112,
-    "name": "'89 Mazda Savanna RX-7 FC3S",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/89mazdasavannarx7fc3s.webp"
-  },
-  {
-    "number": 113,
-    "name": "Corvette C7 Z06",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/corvettec7z06.webp"
-  },
-  {
-    "number": 114,
-    "name": "Custom '66 Toronado",
-    "series": "Factory Fresh",
-    "image": "assets/fotos/2026/custom66toronado.webp"
-  },
-  {
-    "number": 115,
-    "name": "Custom 2020 Honda e",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/custom2020hondae.webp"
-  },
-  {
-    "number": 116,
-    "name": "'87 Ford Sierra Cosworth",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/87fordsierracosworth.webp"
-  },
-  {
-    "number": 117,
-    "name": "Erikenstein Rod",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/erikensteinrod.webp"
-  },
-  {
-    "number": 118,
-    "name": "Pedal Driver",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/pedaldriver.webp"
-  },
-  {
-    "number": 119,
-    "name": "'33 Ford Lo Boy",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/33fordloboy.webp"
-  },
-  {
-    "number": 120,
-    "name": "Scuderia Ferrari HP",
-    "series": "Formula 1",
-    "image": "assets/fotos/2026/scuderiaferrarihp.webp"
-  },
-  {
-    "number": 121,
-    "name": "2023 Nissan Z",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/2023nissanz.webp"
-  },
-  {
-    "number": 122,
-    "name": "Cone Shaker",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/coneshaker.webp"
-  },
-  {
-    "number": 123,
-    "name": "Maserati Tipo 61",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/maseratitipo61.webp"
-  },
-  {
-    "number": 124,
-    "name": "2016 Ford GT Race",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/2016fordgtrace.webp"
-  },
-  {
-    "number": 125,
-    "name": "2024 Aston Martin Vantage GT3",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/2024astonmartinvantagegt3.webp"
-  },
-  {
-    "number": 126,
-    "name": "'64 Dodge 330",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/64dodge330.webp"
-  },
-  {
-    "number": 127,
-    "name": "Custom '72 Chevy LUV",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/custom72chevyluv.webp"
-  },
-  {
-    "number": 128,
-    "name": "Datsun 620",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/datsun620.webp"
-  },
-  {
-    "number": 129,
-    "name": "Standard Kart",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/standardkart.webp"
-  },
-  {
-    "number": 130,
-    "name": "2019 Audi R8 Spyder",
-    "series": "Drop Tops",
-    "image": "assets/fotos/2026/2019audir8spyder.webp"
-  },
-  {
-    "number": 131,
-    "name": "Fiat Beast of Turin",
-    "series": "Drop Tops",
-    "image": "assets/fotos/2026/fiatbeastofturin.webp"
-  },
-  {
-    "number": 132,
-    "name": "Bullet Proof",
-    "series": "X-Raycers",
-    "image": "assets/fotos/2026/bulletproof.webp"
-  },
-  {
-    "number": 133,
-    "name": "8 Crate",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/8crate.webp"
-  },
-  {
-    "number": 134,
-    "name": "'20 Dodge Charger Hellcat",
-    "series": "Nightspeed",
-    "image": "assets/fotos/2026/20dodgechargerhellcat.webp"
-  },
-  {
-    "number": 135,
-    "name": "Flippin Fast",
-    "series": "HW All Drivers Welcome",
-    "image": "assets/fotos/2026/flippinfast.webp"
-  },
-  {
-    "number": 136,
-    "name": "'98 Honda Prelude",
-    "series": "Factory Fresh",
-    "image": "assets/fotos/2026/98hondaprelude.webp"
-  },
-  {
-    "number": 137,
-    "name": "La Troca",
-    "series": "Layin' Low",
-    "image": "assets/fotos/2026/latroca.webp"
-  },
-  {
-    "number": 138,
-    "name": "Morgan Super 3",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/morgansuper3.webp"
-  },
-  {
-    "number": 139,
-    "name": "Bone Shaker",
-    "series": "HW Fan Driven",
-    "image": "assets/fotos/2026/boneshaker.webp"
-  },
-  {
-    "number": 140,
-    "name": "Mid Mill",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/midmill.webp"
-  },
-  {
-    "number": 141,
-    "name": "Screamliner",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/screamliner.webp"
-  },
-  {
-    "number": 142,
-    "name": "Mazda RX-3 (Tooned)",
-    "series": "Tooned"
-  },
-  {
-    "number": 143,
-    "name": "Deora Too'nd",
-    "series": "Tooned",
-    "image": "assets/fotos/2026/deoratoond.webp"
-  },
-  {
-    "number": 144,
-    "name": "Classic TV Series Batmobile",
-    "series": "Batman",
-    "image": "assets/fotos/2026/classictvseriesbatmobile.webp"
-  },
-  {
-    "number": 145,
-    "name": "El Segundo Rallye",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/elsegundorallye.webp"
-  },
-  {
-    "number": 146,
-    "name": "Mazda Autozam",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/mazdaautozam.webp"
-  },
-  {
-    "number": 147,
-    "name": "2 Jet Z",
-    "series": "HW Dream Garage",
-    "image": "assets/fotos/2026/2jetz.webp"
-  },
-  {
-    "number": 148,
-    "name": "Tooned Purple Passion",
-    "series": "HW Dream Garage",
-    "image": "assets/fotos/2026/toonedpurplepassion.webp"
-  },
-  {
-    "number": 149,
-    "name": "Honda Odyssey",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/hondaodyssey.webp"
-  },
-  {
-    "number": 150,
-    "name": "Dino 206 GT",
-    "series": "Ferrari",
-    "image": "assets/fotos/2026/dino206gt.webp"
-  },
-  {
-    "number": 151,
-    "name": "Ford F-150 Lightning SuperTruck",
-    "series": "Truckin' Along",
-    "image": "assets/fotos/2026/fordf150lightningsupertruck.webp"
-  },
-  {
-    "number": 152,
-    "name": "BMW 635 CSi",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/bmw635csi.webp"
-  },
-  {
-    "number": 153,
-    "name": "'41 Willys",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/41willys.webp"
-  },
-  {
-    "number": 154,
-    "name": "Kick Sauber F1 Team",
-    "series": "Formula 1",
-    "image": "assets/fotos/2026/kicksauberf1team.webp"
-  },
-  {
-    "number": 155,
-    "name": "Vairstrike",
-    "series": "HW Mods",
-    "image": "assets/fotos/2026/vairstrike.webp"
-  },
-  {
-    "number": 156,
-    "name": "Custom Otto",
-    "series": "Mattel",
-    "image": "assets/fotos/2026/customotto.webp"
-  },
-  {
-    "number": 157,
-    "name": "'20 Toyota GR Supra",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/20toyotagrsupra.webp"
-  },
-  {
-    "number": 158,
-    "name": "Mach Speeder",
-    "series": "Exoticars",
-    "image": "assets/fotos/2026/machspeeder.webp"
-  },
-  {
-    "number": 159,
-    "name": "Honda Civic Custom",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/hondaciviccustom.webp"
-  },
-  {
-    "number": 160,
-    "name": "Lotus Sport Elise",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/lotussportelise.webp"
-  },
-  {
-    "number": 161,
-    "name": "'70 Ford Escort RS1600",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/70fordescortrs1600.webp"
-  },
-  {
-    "number": 162,
-    "name": "Total Disposal",
-    "series": "HW Heavyweights",
-    "image": "assets/fotos/2026/totaldisposal.webp"
-  },
-  {
-    "number": 163,
-    "name": "Cadillac Celestiq",
-    "series": "HW EV",
-    "image": "assets/fotos/2026/cadillaccelestiq.webp"
-  },
-  {
-    "number": 164,
-    "name": "Classic '55 Nomad",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/classic55nomad.webp"
-  },
-  {
-    "number": 165,
-    "name": "Gone Mad",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/gonemad.webp"
-  },
-  {
-    "number": 166,
-    "name": "Twin Tags",
-    "series": "Experimotors",
-    "image": "assets/fotos/2026/twintags.webp"
-  },
-  {
-    "number": 167,
-    "name": "Head Gasket",
-    "series": "HW All Drivers Welcome",
-    "image": "assets/fotos/2026/headgasket.webp"
-  },
-  {
-    "number": 168,
-    "name": "Mailed It!",
-    "series": "Team Wheels",
-    "image": "assets/fotos/2026/mailedit.webp"
-  },
-  {
-    "number": 169,
-    "name": "Super Twin Mill",
-    "series": "Hot Wheels Let's Race",
-    "image": "assets/fotos/2026/supertwinmill.webp"
-  },
-  {
-    "number": 170,
-    "name": "'64 Lincoln Continental",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/64lincolncontinental.webp"
-  },
-  {
-    "number": 171,
-    "name": "1983 Porsche 928S",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/1983porsche928s.webp"
-  },
-  {
-    "number": 172,
-    "name": "Tooned Volkswagen Golf Mk1",
-    "series": "Tooned",
-    "image": "assets/fotos/2026/toonedvolkswagengolfmk1.webp"
-  },
-  {
-    "number": 173,
-    "name": "Ferrari F2004",
-    "series": "HW Starting Grid",
-    "image": "assets/fotos/2026/ferrarif2004.webp"
-  },
-  {
-    "number": 174,
-    "name": "Duck N' Roll",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/ducknroll.webp"
-  },
-  {
-    "number": 175,
-    "name": "'94 Audi Avant RS2",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/94audiavantrs2.webp"
-  },
-  {
-    "number": 176,
-    "name": "Subaru Impreza",
-    "series": "HW J-Imports"
-  },
-  {
-    "number": 177,
-    "name": "'88 Mitsubishi Starion",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/88mitsubishistarion.webp"
-  },
-  {
-    "number": 178,
-    "name": "Click Shift",
-    "series": "HW All Drivers Welcome",
-    "image": "assets/fotos/2026/clickshift.webp"
-  },
-  {
-    "number": 179,
-    "name": "Mountain Mauler",
-    "series": "Hot Wheels Let's Race",
-    "image": "assets/fotos/2026/mountainmauler.webp"
-  },
-  {
-    "number": 180,
-    "name": "'55 Chevy",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/55chevy.webp"
-  },
-  {
-    "number": 181,
-    "name": "Mercedes-Benz CLA HW",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/mercedesbenzclahw.webp"
-  },
-  {
-    "number": 182,
-    "name": "Chop 'n Bloc",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/chopnbloc.webp"
-  },
-  {
-    "number": 183,
-    "name": "'70 Buick GSX",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/70buickgsx.webp"
-  },
-  {
-    "number": 184,
-    "name": "'68 Shelby GT500",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/68shelbygt500.webp"
-  },
-  {
-    "number": 185,
-    "name": "Aston Martin Aramco Formula One Team",
-    "series": "Formula 1",
-    "image": "assets/fotos/2026/astonmartinaramcoformulaoneteam.webp"
-  },
-  {
-    "number": 186,
-    "name": "Amaru GTC",
-    "series": "HW Mods",
-    "image": "assets/fotos/2026/amarugtc.webp"
-  },
-  {
-    "number": 187,
-    "name": "PT Fast",
-    "series": "HW Mods",
-    "image": "assets/fotos/2026/ptfast.webp"
-  },
-  {
-    "number": 188,
-    "name": "'70 Dodge Charger (Tooned)",
-    "series": "Tooned"
-  },
-  {
-    "number": 189,
-    "name": "'11 Corvette Grand Sport",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/11corvettegrandsport.webp"
-  },
-  {
-    "number": 190,
-    "name": "'82 Toyota Supra",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/82toyotasupra.webp"
-  },
-  {
-    "number": 191,
-    "name": "'65 Mercury Comet Cyclone",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/65mercurycometcyclone.webp"
-  },
-  {
-    "number": 192,
-    "name": "Fiat 500C",
-    "series": "Drag Racers",
-    "image": "assets/fotos/2026/fiat500c.webp"
-  },
-  {
-    "number": 193,
-    "name": "'63 Chevy II",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/63chevyii.webp"
-  },
-  {
-    "number": 194,
-    "name": "Lil' Roar",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/lilroar.webp"
-  },
-  {
-    "number": 195,
-    "name": "Spider-Mobile",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/spidermobile.webp"
-  },
-  {
-    "number": 196,
-    "name": "Sweet Driver",
-    "series": "Sweet Rides",
-    "image": "assets/fotos/2026/sweetdriver.webp"
-  },
-  {
-    "number": 197,
-    "name": "Mad Drip",
-    "series": "Sweet Rides",
-    "image": "assets/fotos/2026/maddrip.webp"
-  },
-  {
-    "number": 198,
-    "name": "Toyota AE86 Sprinter Trueno",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/toyotaae86sprintertrueno.webp"
-  },
-  {
-    "number": 199,
-    "name": "Nissan Skyline GT-R (BNR34)",
-    "series": "HW J-Imports",
-    "image": "assets/fotos/2026/nissanskylinegtrbnr34.webp"
-  },
-  {
-    "number": 200,
-    "name": "Punk Rod",
-    "series": "Team Wheels",
-    "image": "assets/fotos/2026/punkrod.webp"
-  },
-  {
-    "number": 201,
-    "name": "1970 Pontiac Firebird",
-    "series": "Team Wheels",
-    "image": "assets/fotos/2026/1970pontiacfirebird.webp"
-  },
-  {
-    "number": 202,
-    "name": "Street Shaker",
-    "series": "Trophy Case",
-    "image": "assets/fotos/2026/streetshaker.webp"
-  },
-  {
-    "number": 203,
-    "name": "Street Shrieker",
-    "series": "Hot Wheels Let's Race",
-    "image": "assets/fotos/2026/streetshrieker.webp"
-  },
-  {
-    "number": 204,
-    "name": "Mod Mill",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/modmill.webp"
-  },
-  {
-    "number": 205,
-    "name": "Jaguar XJC V12 Coupe",
-    "series": "HW Euro",
-    "image": "assets/fotos/2026/jaguarxjcv12coupe.webp"
-  },
-  {
-    "number": 206,
-    "name": "Bully Goat",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/bullygoat.webp"
-  },
-  {
-    "number": 207,
-    "name": "'18 Camaro SS",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/18camaross.webp"
-  },
-  {
-    "number": 208,
-    "name": "Porsche 911 Carrera RS 2.7",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/porsche911carrerars27.webp"
-  },
-  {
-    "number": 209,
-    "name": "Mini JCW Electric",
-    "series": "Then and Now",
-    "image": "assets/fotos/2026/minijcwelectric.webp"
-  },
-  {
-    "number": 210,
-    "name": "'19 Mercedes-Benz A-Class",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/19mercedesbenzaclass.webp"
-  },
-  {
-    "number": 211,
-    "name": "1972 Datsun Sunny Coupe",
-    "series": "Compact Kings",
-    "image": "assets/fotos/2026/1972datsunsunnycoupe.webp"
-  },
-  {
-    "number": 212,
-    "name": "Hyper Rocker",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/hyperrocker.webp"
-  },
-  {
-    "number": 213,
-    "name": "'21 Ford Bronco",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/21fordbronco.webp"
-  },
-  {
-    "number": 214,
-    "name": "'68 Corvette Gas Monkey Garage",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/68corvettegasmonkeygarage.webp"
-  },
-  {
-    "number": 215,
-    "name": "Lil' Mad",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/lilmad.webp"
-  },
-  {
-    "number": 216,
-    "name": "HW Test Ride",
-    "series": "Trophy Case",
-    "image": "assets/fotos/2026/hwtestride.webp"
-  },
-  {
-    "number": 217,
-    "name": "Mad Manga",
-    "series": "Hot Wheels Let's Race",
-    "image": "assets/fotos/2026/madmanga.webp"
-  },
-  {
-    "number": 218,
-    "name": "Alfa Romeo Giulia TI Super",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/alfaromeogiuliatisuper.webp"
-  },
-  {
-    "number": 219,
-    "name": "Project Twin Mill",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/projecttwinmill.webp"
-  },
-  {
-    "number": 220,
-    "name": "Custom '62 Chevy Pickup",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/custom62chevypickup.webp"
-  },
-  {
-    "number": 221,
-    "name": "'96 Dodge Viper GTS",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/96dodgevipergts.webp"
-  },
-  {
-    "number": 222,
-    "name": "'94 Toyota Supra (Tooned)",
-    "series": "Tooned"
-  },
-  {
-    "number": 223,
-    "name": "2019 Audi TT Safari",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/2019audittsafari.webp"
-  },
-  {
-    "number": 224,
-    "name": "1970 Custom Plymouth Roadrunner",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/1970customplymouthroadrunner.webp"
-  },
-  {
-    "number": 225,
-    "name": "Nissan Maxima Drift Car",
-    "series": "Wagons",
-    "image": "assets/fotos/2026/nissanmaximadriftcar.webp"
-  },
-  {
-    "number": 226,
-    "name": "Salt Streaker",
-    "series": "Team Wheels",
-    "image": "assets/fotos/2026/saltstreaker.webp"
-  },
-  {
-    "number": 227,
-    "name": "'71 Lamborghini Miura SV",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/71lamborghinimiurasv.webp"
-  },
-  {
-    "number": 228,
-    "name": "'66 Buick Riviera",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/66buickriviera.webp"
-  },
-  {
-    "number": 229,
-    "name": "Ford Model A Custom '31",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/fordmodelacustom31.webp"
-  },
-  {
-    "number": 230,
-    "name": "Uncertain-T",
-    "series": "Rod Squad",
-    "image": "assets/fotos/2026/uncertaint.webp"
-  },
-  {
-    "number": 231,
-    "name": "'68 Mercury Cougar",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/68mercurycougar.webp"
-  },
-  {
-    "number": 232,
-    "name": "Slide-Burn",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/slideburn.webp"
-  },
-  {
-    "number": 233,
-    "name": "Armored Batmobile",
-    "series": "Batman",
-    "image": "assets/fotos/2026/armoredbatmobile.webp"
-  },
-  {
-    "number": 234,
-    "name": "'23 Ram 1500",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/23ram1500.webp"
-  },
-  {
-    "number": 235,
-    "name": "Party Wagon",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/partywagon.webp"
-  },
-  {
-    "number": 236,
-    "name": "Mickey Mouse Car",
-    "series": "Screen Time",
-    "image": "assets/fotos/2026/mickeymousecar.webp"
-  },
-  {
-    "number": 237,
-    "name": "Circle Tracker",
-    "series": "HW All Drivers Welcome",
-    "image": "assets/fotos/2026/circletracker.webp"
-  },
-  {
-    "number": 238,
-    "name": "Fast Fish",
-    "series": "Team Wheels",
-    "image": "assets/fotos/2026/fastfish.webp"
-  },
-  {
-    "number": 239,
-    "name": "Go-Realla-Fast",
-    "series": "Trophy Case",
-    "image": "assets/fotos/2026/goreallafast.webp"
-  },
-  {
-    "number": 240,
-    "name": "Surf 'N Turf",
-    "series": "Hot Wheels Let's Race",
-    "image": "assets/fotos/2026/surfnturf.webp"
-  },
-  {
-    "number": 241,
-    "name": "1963 Ford Galaxie",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/1963fordgalaxie.webp"
-  },
-  {
-    "number": 242,
-    "name": "'96 Chevrolet Impala SS",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/96chevroletimpalass.webp"
-  },
-  {
-    "number": 243,
-    "name": "Aston Martin DB5 Safari Edition",
-    "series": "HW Dirt",
-    "image": "assets/fotos/2026/astonmartindb5safariedition.webp"
-  },
-  {
-    "number": 244,
-    "name": "Nissan Skyline HT 2000GT-X",
-    "series": "Screen Time"
-  },
-  {
-    "number": 245,
-    "name": "'70 Plymouth AAR Cuda",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/70plymouthaarcuda.webp"
-  },
-  {
-    "number": 246,
-    "name": "Ridge Crest GT",
-    "series": "HW Torque",
-    "image": "assets/fotos/2026/ridgecrestgt.webp"
-  },
-  {
-    "number": 247,
-    "name": "Gazella GT",
-    "series": "Trophy Case",
-    "image": "assets/fotos/2026/gazellagt.webp"
-  },
-  {
-    "number": 248,
-    "name": "Custom Vanster",
-    "series": "Trophy Case",
-    "image": "assets/fotos/2026/customvanster.webp"
-  },
-  {
-    "number": 249,
-    "name": "'67 Pontiac Firebird 400",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/67pontiacfirebird400.webp"
-  },
-  {
-    "number": 250,
-    "name": "Porsche 908-3",
-    "series": "Cool Classics",
-    "image": "assets/fotos/2026/porsche9083.webp"
-  },
-  {
-    "name": "Toyota Supra Chase",
-    "category": "premium",
-    "series": "Fast & Furious Premium",
-    "sku": "JHW78",
-    "aliases": [
-      "Supra Chase"
-    ],
-    "variant": "Naranja",
-    "wave": "Mix 4",
-    "waveOrder": 4,
-    "url": "https://allhotwheels.com/car/2026/fast-furious/jhw78/toyota-supra",
-    "image": "https://www.hwcgarage.com/_img/rs:fit:1280:1280/el:1/q:80/plain/s3://media-hwc/public/119253/01_2e8bc783-9ed0-4db1-85f2-35903e47a231.webp"
-  },
-  {
-    "name": "1970 Dodge Charger R/T Chase",
-    "category": "premium",
-    "series": "Fast & Furious Premium",
-    "sku": "JHW74",
-    "aliases": [
-      "Charger chase"
-    ],
-    "variant": "Negro",
-    "wave": "Mix 3",
-    "waveOrder": 3,
-    "url": "https://allhotwheels.com/car/2026/fast-furious/jhw74/1970-dodge-charger-r-t",
-    "image": "https://www.hwcgarage.com/_img/rs:fit:1280:1280/el:1/q:80/plain/s3://media-hwc/public/87648/01_f03a4c5c-a55f-4cb8-965d-fa65c0bab800.webp"
-  },
-  {
-    "number": 199,
-    "name": "Nissan Skyline GT-R (BNR34)",
-    "series": "HW J-Imports",
-    "sku": "JJL88",
-    "aliases": [
-      "Nissan R34 Negro 2026"
-    ],
-    "variant": "Negro",
-    "url": "https://www.hwcgarage.com/en/vehicle/nissan-skyline-gt-r-bnr34-2026-noir-jjl88",
-    "image": "https://www.hwcgarage.com/_img/rs:fit:1280:1280/el:1/q:80/plain/s3://media-hwc/public/120617/01_71723fe6-256d-43ab-a10b-7e9382d245f3.webp"
-  },
-  {
-    "category": "premium",
-    "name": "Enzo Ferrari",
-    "series": "Boulevard #156",
-    "sku": "JHW22",
-    "aliases": [
-      "Ferrari Enzo"
-    ],
-    "url": "https://creations.mattel.com/products/hot-wheels-premium-boulevard-enzo-ferrari-jhw22",
-    "image": "https://images.mattel.net/image/upload/c_scale,w_160/creations-us-prod/files/8202571238d9e231c82ddd514b8dbbfb1920d16d.jpg?v=1786721981"
-  },
-  {
-    "category": "premium",
-    "name": "1995 Mitsubishi Eclipse Chase",
-    "series": "Fast & Furious Premium",
-    "variant": "Verde",
-    "sku": "JHW68",
-    "aliases": [
-      "Eclipse chase"
-    ],
-    "wave": "Mix 1",
-    "waveOrder": 1,
-    "url": "https://hotwheelstrackercollection.it/car/Ft1fMqwSce",
-    "image": "https://hotwheelstrackercollection.it/website/proxy_image.php?h=Ft1fMqwSce"
-  }
+  {"number": 1, "name": "Mazda MX-5 Miata", "series": "HW Dream Garage", "image": "assets/fotos/2026/mazdamx5miata.webp"},
+  {"number": 2, "name": "'16 Lamborghini Centenario Roadster", "series": "Exoticars", "image": "assets/fotos/2026/16lamborghinicentenarioroadster.webp"},
+  {"number": 3, "name": "Gordon Murray Automotive T.33", "series": "Exoticars", "image": "assets/fotos/2026/gordonmurrayautomotivet33.webp"},
+  {"number": 4, "name": "Batmobile (The Batman)", "series": "Batman"},
+  {"number": 5, "name": "Pass 'n Go", "series": "Drop Tops", "image": "assets/fotos/2026/passngo.webp"},
+  {"number": 6, "name": "RD-06", "series": "X-Raycers", "image": "assets/fotos/2026/rd06.webp"},
+  {"number": 7, "name": "Solar Reflex", "series": "HW EV", "image": "assets/fotos/2026/solarreflex.webp"},
+  {"number": 8, "name": "Ford Mustang Mach-E 1400", "series": "HW EV", "image": "assets/fotos/2026/fordmustangmache1400.webp"},
+  {"number": 9, "name": "'87 Buick Regal GNX", "series": "Nightspeed", "image": "assets/fotos/2026/87buickregalgnx.webp"},
+  {"number": 10, "name": "'20 Ford Mustang Shelby GT500", "series": "Nightspeed"},
+  {"number": 11, "name": "'18 Honda Civic Type R", "series": "Nightspeed"},
+  {"number": 12, "name": "Carbonator", "series": "Experimotors", "image": "assets/fotos/2026/carbonator.webp"},
+  {"number": 13, "name": "Drift-Ender", "series": "Truckin' Along", "image": "assets/fotos/2026/driftender.webp"},
+  {"number": 14, "name": "'20 Jeep Gladiator", "series": "Truckin' Along", "image": "assets/fotos/2026/20jeepgladiator.webp"},
+  {"number": 15, "name": "Porsche 911 Carrera T", "series": "Factory Fresh", "image": "assets/fotos/2026/porsche911carrerat.webp"},
+  {"number": 16, "name": "Maserati Shamal", "series": "Factory Fresh", "image": "assets/fotos/2026/maseratishamal.webp"},
+  {"number": 17, "name": "Bounce'n Bass", "series": "Layin' Low", "image": "assets/fotos/2026/bouncenbass.webp"},
+  {"number": 18, "name": "Deora II", "series": "HW Fan Driven", "image": "assets/fotos/2026/deoraii.webp"},
+  {"number": 19, "name": "Rodger Dodger", "series": "HW Fan Driven", "image": "assets/fotos/2026/rodgerdodger.webp"},
+  {"number": 20, "name": "McLaren Formula 1 Team", "series": "Formula 1", "image": "assets/fotos/2026/mclarenformula1team.webp"},
+  {"number": 21, "name": "Barbie Dream Camper", "series": "Mattel", "image": "assets/fotos/2026/barbiedreamcamper.webp"},
+  {"number": 22, "name": "Instant Boost", "series": "HW Starting Grid", "image": "assets/fotos/2026/instantboost.webp"},
+  {"number": 23, "name": "'69 Dodge Charger Daytona", "series": "HW Starting Grid", "image": "assets/fotos/2026/69dodgechargerdaytona.webp"},
+  {"number": 24, "name": "Track Ripper", "series": "HW Starting Grid", "image": "assets/fotos/2026/trackripper.webp"},
+  {"number": 25, "name": "McMurtry Spéirling", "series": "Exoticars", "image": "assets/fotos/2026/mcmurtryspirling.webp"},
+  {"number": 26, "name": "Pagani Zonda Cinque", "series": "Exoticars", "image": "assets/fotos/2026/paganizondacinque.webp"},
+  {"number": 27, "name": "Optimus Prime", "series": "Screen Time", "image": "assets/fotos/2026/optimusprime.webp"},
+  {"number": 28, "name": "HW K.I.T.T. Concept", "series": "Screen Time", "image": "assets/fotos/2026/hwkittconcept.webp"},
+  {"number": 29, "name": "'92 Dodge Viper RT/10", "series": "Drop Tops", "image": "assets/fotos/2026/92dodgeviperrt10.webp"},
+  {"number": 30, "name": "X-Steam", "series": "X-Raycers", "image": "assets/fotos/2026/xsteam.webp"},
+  {"number": 31, "name": "La Liebre", "series": "HW Dream Garage", "image": "assets/fotos/2026/laliebre.webp"},
+  {"number": 32, "name": "5 Alarm", "series": "HW Heavyweights", "image": "assets/fotos/2026/5alarm.webp"},
+  {"number": 33, "name": "Haulerback", "series": "HW Heavyweights", "image": "assets/fotos/2026/haulerback.webp"},
+  {"number": 34, "name": "Porsche Taycan Turbo S", "series": "HW EV", "image": "assets/fotos/2026/porschetaycanturbos.webp"},
+  {"number": 35, "name": "Wattzup", "series": "HW EV", "image": "assets/fotos/2026/wattzup.webp"},
+  {"number": 36, "name": "'70 Dodge Hemi Challenger", "series": "Nightspeed", "image": "assets/fotos/2026/70dodgehemichallenger.webp"},
+  {"number": 37, "name": "Cupra e-Racer", "series": "Nightspeed", "image": "assets/fotos/2026/cupraeracer.webp"},
+  {"number": 38, "name": "24/Seven", "series": "Nightspeed", "image": "assets/fotos/2026/24seven.webp"},
+  {"number": 39, "name": "Roller Toaster", "series": "Experimotors", "image": "assets/fotos/2026/rollertoaster.webp"},
+  {"number": 40, "name": "HW Braille Racer - Twin Mill", "series": "HW All Drivers Welcome"},
+  {"number": 41, "name": "Ferrari SF90 Stradale", "series": "Ferrari", "image": "assets/fotos/2026/ferrarisf90stradale.webp"},
+  {"number": 42, "name": "'83 Chevy Silverado", "series": "Truckin' Along", "image": "assets/fotos/2026/83chevysilverado.webp"},
+  {"number": 43, "name": "Ford Mustang GTD", "series": "Factory Fresh", "image": "assets/fotos/2026/fordmustanggtd.webp"},
+  {"number": 44, "name": "'59 Chevy Impala", "series": "Layin' Low", "image": "assets/fotos/2026/59chevyimpala.webp"},
+  {"number": 45, "name": "'47 Chevy Fleetline", "series": "Layin' Low", "image": "assets/fotos/2026/47chevyfleetline.webp"},
+  {"number": 46, "name": "Purple Passion", "series": "HW Fan Driven", "image": "assets/fotos/2026/purplepassion.webp"},
+  {"number": 47, "name": "High-Tail Chaser", "series": "HW Mods", "image": "assets/fotos/2026/hightailchaser.webp"},
+  {"number": 48, "name": "Monster High Ghoul Mobile", "series": "Mattel", "image": "assets/fotos/2026/monsterhighghoulmobile.webp"},
+  {"number": 49, "name": "Quick Chat", "series": "Mattel", "image": "assets/fotos/2026/quickchat.webp"},
+  {"number": 50, "name": "Bugatti Bolide", "series": "HW Starting Grid", "image": "assets/fotos/2026/bugattibolide.webp"},
+  {"number": 51, "name": "The Dark Knight Batmobile", "series": "Batman", "image": "assets/fotos/2026/thedarkknightbatmobile.webp"},
+  {"number": 52, "name": "Porsche 911 Turbo Cabriolet", "series": "Drop Tops", "image": "assets/fotos/2026/porsche911turbocabriolet.webp"},
+  {"number": 53, "name": "'69 Chevelle", "series": "X-Raycers", "image": "assets/fotos/2026/69chevelle.webp"},
+  {"number": 54, "name": "Donut Drifter", "series": "Sweet Rides", "image": "assets/fotos/2026/donutdrifter.webp"},
+  {"number": 55, "name": "Dessert Drifter", "series": "Sweet Rides", "image": "assets/fotos/2026/dessertdrifter.webp"},
+  {"number": 56, "name": "'67 Camaro", "series": "HW Dream Garage", "image": "assets/fotos/2026/67camaro.webp"},
+  {"number": 57, "name": "Raijin Express", "series": "HW Heavyweights", "image": "assets/fotos/2026/raijinexpress.webp"},
+  {"number": 58, "name": "Electro Silhouette", "series": "HW EV", "image": "assets/fotos/2026/electrosilhouette.webp"},
+  {"number": 59, "name": "Lucid Air", "series": "HW EV", "image": "assets/fotos/2026/lucidair.webp"},
+  {"number": 60, "name": "Toyota Prius Custom", "series": "HW J-Imports", "image": "assets/fotos/2026/toyotapriuscustom.webp"},
+  {"number": 61, "name": "Mazda RX-7", "series": "HW J-Imports", "image": "assets/fotos/2026/mazdarx7.webp"},
+  {"number": 62, "name": "Ferrari 365 GTB4 Competizione", "series": "Ferrari", "image": "assets/fotos/2026/ferrari365gtb4competizione.webp"},
+  {"number": 63, "name": "Ferrari F40 Competizione", "series": "Ferrari", "image": "assets/fotos/2026/ferrarif40competizione.webp"},
+  {"number": 64, "name": "Mercedes-Benz Unimog 1300L", "series": "Truckin' Along", "image": "assets/fotos/2026/mercedesbenzunimog1300l.webp"},
+  {"number": 65, "name": "Drift Box", "series": "HW Euro", "image": "assets/fotos/2026/driftbox.webp"},
+  {"number": 66, "name": "'17 Audi RS 6 Avant", "series": "HW Euro", "image": "assets/fotos/2026/17audirs6avant.webp"},
+  {"number": 67, "name": "Lotus Cortina", "series": "HW Euro", "image": "assets/fotos/2026/lotuscortina.webp"},
+  {"number": 68, "name": "Visa Cash App Racing Bulls Formula One Team", "series": "Formula 1", "image": "assets/fotos/2026/visacashappracingbullsformulaoneteam.webp"},
+  {"number": 69, "name": "Volvo 240 Drift Wagon", "series": "HW Mods", "image": "assets/fotos/2026/volvo240driftwagon.webp"},
+  {"number": 70, "name": "Decidedly Go", "series": "Mattel", "image": "assets/fotos/2026/decidedlygo.webp"},
+  {"number": 71, "name": "Austin Mini Cooper S", "series": "Then and Now", "image": "assets/fotos/2026/austinminicoopers.webp"},
+  {"number": 72, "name": "Datsun 240Z", "series": "Then and Now", "image": "assets/fotos/2026/datsun240z.webp"},
+  {"number": 73, "name": "BMW M4 GT3", "series": "HW Starting Grid", "image": "assets/fotos/2026/bmwm4gt3.webp"},
+  {"number": 74, "name": "McLaren W1", "series": "Exoticars", "image": "assets/fotos/2026/mclarenw1.webp"},
+  {"number": 75, "name": "X-cceleron", "series": "Exoticars", "image": "assets/fotos/2026/xcceleron.webp"},
+  {"number": 76, "name": "'76 Chevy Chevette", "series": "Drag Racers", "image": "assets/fotos/2026/76chevychevette.webp"},
+  {"number": 77, "name": "Supercharged", "series": "Drag Racers", "image": "assets/fotos/2026/supercharged.webp"},
+  {"number": 78, "name": "Hako Type D", "series": "Compact Kings", "image": "assets/fotos/2026/hakotyped.webp"},
+  {"number": 79, "name": "Hoto Roto", "series": "Compact Kings", "image": "assets/fotos/2026/hotoroto.webp"},
+  {"number": 80, "name": "Kei Swap", "series": "Compact Kings", "image": "assets/fotos/2026/keiswap.webp"},
+  {"number": 81, "name": "Hot Wheengs", "series": "X-Raycers", "image": "assets/fotos/2026/hotwheengs.webp"},
+  {"number": 82, "name": "Birthday Burner", "series": "Sweet Rides", "image": "assets/fotos/2026/birthdayburner.webp"},
+  {"number": 83, "name": "Rapid Pulse", "series": "HW Heavyweights", "image": "assets/fotos/2026/rapidpulse.webp"},
+  {"number": 84, "name": "Polestar TRX", "series": "HW EV", "image": "assets/fotos/2026/polestartrx.webp"},
+  {"number": 85, "name": "Voltage Spike", "series": "HW EV", "image": "assets/fotos/2026/voltagespike.webp"},
+  {"number": 86, "name": "VW ID. Buzz Bomb", "series": "HW Euro", "image": "assets/fotos/2026/vwidbuzzbomb.webp"},
+  {"number": 87, "name": "Cruise Bruiser", "series": "Wagons", "image": "assets/fotos/2026/cruisebruiser.webp"},
+  {"number": 88, "name": "Nissan Skyline 2000 GT-R", "series": "HW J-Imports", "image": "assets/fotos/2026/nissanskyline2000gtr.webp"},
+  {"number": 89, "name": "1985 Honda CR-X", "series": "HW J-Imports", "image": "assets/fotos/2026/1985hondacrx.webp"},
+  {"number": 90, "name": "'16 Cadillac ATS-V R", "series": "Nightspeed", "image": "assets/fotos/2026/16cadillacatsvr.webp"},
+  {"number": 91, "name": "LB-WORKS Lamborghini Huracán Coupé", "series": "Nightspeed", "image": "assets/fotos/2026/lbworkslamborghinihuracncoup.webp"},
+  {"number": 92, "name": "Feline Lucky", "series": "Experimotors", "image": "assets/fotos/2026/felinelucky.webp"},
+  {"number": 93, "name": "Coupé Clip", "series": "Experimotors", "image": "assets/fotos/2026/coupclip.webp"},
+  {"number": 94, "name": "Ferrari 12Cilindri", "series": "Ferrari", "image": "assets/fotos/2026/ferrari12cilindri.webp"},
+  {"number": 95, "name": "'64 Impala", "series": "Layin' Low", "image": "assets/fotos/2026/64impala.webp"},
+  {"number": 96, "name": "El Segundo Coupe", "series": "HW Fan Driven", "image": "assets/fotos/2026/elsegundocoupe.webp"},
+  {"number": 97, "name": "Corvette Grand Sport", "series": "Then and Now", "image": "assets/fotos/2026/corvettegrandsport.webp"},
+  {"number": 98, "name": "'96 Porsche Carrera", "series": "Then and Now", "image": "assets/fotos/2026/96porschecarrera.webp"},
+  {"number": 99, "name": "Renault Espace F1", "series": "HW Starting Grid", "image": "assets/fotos/2026/renaultespacef1.webp"},
+  {"number": 100, "name": "Twin Dorado", "series": "HW Starting Grid", "image": "assets/fotos/2026/twindorado.webp"},
+  {"number": 101, "name": "'17 Pagani Huayra Roadster", "series": "Exoticars", "image": "assets/fotos/2026/17paganihuayraroadster.webp"},
+  {"number": 102, "name": "Pass'n Gasser", "series": "Drag Racers", "image": "assets/fotos/2026/passngasser.webp"},
+  {"number": 103, "name": "Eggshelleracer", "series": "Drag Racers", "image": "assets/fotos/2026/eggshelleracer.webp"},
+  {"number": 104, "name": "'68 Dodge Dart", "series": "Drag Racers", "image": "assets/fotos/2026/68dodgedart.webp"},
+  {"number": 105, "name": "'85 Honda City Turbo II", "series": "Compact Kings", "image": "assets/fotos/2026/85hondacityturboii.webp"},
+  {"number": 106, "name": "Mazda RX-3", "series": "Compact Kings", "image": "assets/fotos/2026/mazdarx3.webp"},
+  {"number": 107, "name": "1966 Bat Boat", "series": "Batman", "image": "assets/fotos/2026/1966batboat.webp"},
+  {"number": 108, "name": "The Simpsons Family Car", "series": "Screen Time", "image": "assets/fotos/2026/thesimpsonsfamilycar.webp"},
+  {"number": 109, "name": "Time Shifter", "series": "Wagons", "image": "assets/fotos/2026/timeshifter.webp"},
+  {"number": 110, "name": "'70 Chevelle SS Wagon", "series": "Wagons", "image": "assets/fotos/2026/70chevellesswagon.webp"},
+  {"number": 111, "name": "Long Bloc", "series": "Wagons", "image": "assets/fotos/2026/longbloc.webp"},
+  {"number": 112, "name": "'89 Mazda Savanna RX-7 FC3S", "series": "HW J-Imports", "image": "assets/fotos/2026/89mazdasavannarx7fc3s.webp"},
+  {"number": 113, "name": "Corvette C7 Z06", "series": "Nightspeed", "image": "assets/fotos/2026/corvettec7z06.webp"},
+  {"number": 114, "name": "Custom '66 Toronado", "series": "Factory Fresh", "image": "assets/fotos/2026/custom66toronado.webp"},
+  {"number": 115, "name": "Custom 2020 Honda e", "series": "HW EV", "image": "assets/fotos/2026/custom2020hondae.webp"},
+  {"number": 116, "name": "'87 Ford Sierra Cosworth", "series": "HW Euro", "image": "assets/fotos/2026/87fordsierracosworth.webp"},
+  {"number": 117, "name": "Erikenstein Rod", "series": "Rod Squad", "image": "assets/fotos/2026/erikensteinrod.webp"},
+  {"number": 118, "name": "Pedal Driver", "series": "Rod Squad", "image": "assets/fotos/2026/pedaldriver.webp"},
+  {"number": 119, "name": "'33 Ford Lo Boy", "series": "Rod Squad", "image": "assets/fotos/2026/33fordloboy.webp"},
+  {"number": 120, "name": "Scuderia Ferrari HP", "series": "Formula 1", "image": "assets/fotos/2026/scuderiaferrarihp.webp"},
+  {"number": 121, "name": "2023 Nissan Z", "series": "Then and Now", "image": "assets/fotos/2026/2023nissanz.webp"},
+  {"number": 122, "name": "Cone Shaker", "series": "HW Starting Grid", "image": "assets/fotos/2026/coneshaker.webp"},
+  {"number": 123, "name": "Maserati Tipo 61", "series": "HW Starting Grid", "image": "assets/fotos/2026/maseratitipo61.webp"},
+  {"number": 124, "name": "2016 Ford GT Race", "series": "Exoticars", "image": "assets/fotos/2026/2016fordgtrace.webp"},
+  {"number": 125, "name": "2024 Aston Martin Vantage GT3", "series": "Exoticars", "image": "assets/fotos/2026/2024astonmartinvantagegt3.webp"},
+  {"number": 126, "name": "'64 Dodge 330", "series": "Drag Racers", "image": "assets/fotos/2026/64dodge330.webp"},
+  {"number": 127, "name": "Custom '72 Chevy LUV", "series": "Drag Racers", "image": "assets/fotos/2026/custom72chevyluv.webp"},
+  {"number": 128, "name": "Datsun 620", "series": "Compact Kings", "image": "assets/fotos/2026/datsun620.webp"},
+  {"number": 129, "name": "Standard Kart", "series": "Screen Time", "image": "assets/fotos/2026/standardkart.webp"},
+  {"number": 130, "name": "2019 Audi R8 Spyder", "series": "Drop Tops", "image": "assets/fotos/2026/2019audir8spyder.webp"},
+  {"number": 131, "name": "Fiat Beast of Turin", "series": "Drop Tops", "image": "assets/fotos/2026/fiatbeastofturin.webp"},
+  {"number": 132, "name": "Bullet Proof", "series": "X-Raycers", "image": "assets/fotos/2026/bulletproof.webp"},
+  {"number": 133, "name": "8 Crate", "series": "Wagons", "image": "assets/fotos/2026/8crate.webp"},
+  {"number": 134, "name": "'20 Dodge Charger Hellcat", "series": "Nightspeed", "image": "assets/fotos/2026/20dodgechargerhellcat.webp"},
+  {"number": 135, "name": "Flippin Fast", "series": "HW All Drivers Welcome", "image": "assets/fotos/2026/flippinfast.webp"},
+  {"number": 136, "name": "'98 Honda Prelude", "series": "Factory Fresh", "image": "assets/fotos/2026/98hondaprelude.webp"},
+  {"number": 137, "name": "La Troca", "series": "Layin' Low", "image": "assets/fotos/2026/latroca.webp"},
+  {"number": 138, "name": "Morgan Super 3", "series": "HW Euro", "image": "assets/fotos/2026/morgansuper3.webp"},
+  {"number": 139, "name": "Bone Shaker", "series": "HW Fan Driven", "image": "assets/fotos/2026/boneshaker.webp"},
+  {"number": 140, "name": "Mid Mill", "series": "Rod Squad", "image": "assets/fotos/2026/midmill.webp"},
+  {"number": 141, "name": "Screamliner", "series": "Rod Squad", "image": "assets/fotos/2026/screamliner.webp"},
+  {"number": 142, "name": "Mazda RX-3 (Tooned)", "series": "Tooned"},
+  {"number": 143, "name": "Deora Too'nd", "series": "Tooned", "image": "assets/fotos/2026/deoratoond.webp"},
+  {"number": 144, "name": "Classic TV Series Batmobile", "series": "Batman", "image": "assets/fotos/2026/classictvseriesbatmobile.webp"},
+  {"number": 145, "name": "El Segundo Rallye", "series": "HW Dirt", "image": "assets/fotos/2026/elsegundorallye.webp"},
+  {"number": 146, "name": "Mazda Autozam", "series": "HW Dirt", "image": "assets/fotos/2026/mazdaautozam.webp"},
+  {"number": 147, "name": "2 Jet Z", "series": "HW Dream Garage", "image": "assets/fotos/2026/2jetz.webp"},
+  {"number": 148, "name": "Tooned Purple Passion", "series": "HW Dream Garage", "image": "assets/fotos/2026/toonedpurplepassion.webp"},
+  {"number": 149, "name": "Honda Odyssey", "series": "HW J-Imports", "image": "assets/fotos/2026/hondaodyssey.webp"},
+  {"number": 150, "name": "Dino 206 GT", "series": "Ferrari", "image": "assets/fotos/2026/dino206gt.webp"},
+  {"number": 151, "name": "Ford F-150 Lightning SuperTruck", "series": "Truckin' Along", "image": "assets/fotos/2026/fordf150lightningsupertruck.webp"},
+  {"number": 152, "name": "BMW 635 CSi", "series": "HW Euro", "image": "assets/fotos/2026/bmw635csi.webp"},
+  {"number": 153, "name": "'41 Willys", "series": "Rod Squad", "image": "assets/fotos/2026/41willys.webp"},
+  {"number": 154, "name": "Kick Sauber F1 Team", "series": "Formula 1", "image": "assets/fotos/2026/kicksauberf1team.webp"},
+  {"number": 155, "name": "Vairstrike", "series": "HW Mods", "image": "assets/fotos/2026/vairstrike.webp"},
+  {"number": 156, "name": "Custom Otto", "series": "Mattel", "image": "assets/fotos/2026/customotto.webp"},
+  {"number": 157, "name": "'20 Toyota GR Supra", "series": "Then and Now", "image": "assets/fotos/2026/20toyotagrsupra.webp"},
+  {"number": 158, "name": "Mach Speeder", "series": "Exoticars", "image": "assets/fotos/2026/machspeeder.webp"},
+  {"number": 159, "name": "Honda Civic Custom", "series": "Drag Racers", "image": "assets/fotos/2026/hondaciviccustom.webp"},
+  {"number": 160, "name": "Lotus Sport Elise", "series": "Compact Kings", "image": "assets/fotos/2026/lotussportelise.webp"},
+  {"number": 161, "name": "'70 Ford Escort RS1600", "series": "HW Dirt", "image": "assets/fotos/2026/70fordescortrs1600.webp"},
+  {"number": 162, "name": "Total Disposal", "series": "HW Heavyweights", "image": "assets/fotos/2026/totaldisposal.webp"},
+  {"number": 163, "name": "Cadillac Celestiq", "series": "HW EV", "image": "assets/fotos/2026/cadillaccelestiq.webp"},
+  {"number": 164, "name": "Classic '55 Nomad", "series": "Wagons", "image": "assets/fotos/2026/classic55nomad.webp"},
+  {"number": 165, "name": "Gone Mad", "series": "Wagons", "image": "assets/fotos/2026/gonemad.webp"},
+  {"number": 166, "name": "Twin Tags", "series": "Experimotors", "image": "assets/fotos/2026/twintags.webp"},
+  {"number": 167, "name": "Head Gasket", "series": "HW All Drivers Welcome", "image": "assets/fotos/2026/headgasket.webp"},
+  {"number": 168, "name": "Mailed It!", "series": "Team Wheels", "image": "assets/fotos/2026/mailedit.webp"},
+  {"number": 169, "name": "Super Twin Mill", "series": "Hot Wheels Let's Race", "image": "assets/fotos/2026/supertwinmill.webp"},
+  {"number": 170, "name": "'64 Lincoln Continental", "series": "Cool Classics", "image": "assets/fotos/2026/64lincolncontinental.webp"},
+  {"number": 171, "name": "1983 Porsche 928S", "series": "HW Euro", "image": "assets/fotos/2026/1983porsche928s.webp"},
+  {"number": 172, "name": "Tooned Volkswagen Golf Mk1", "series": "Tooned", "image": "assets/fotos/2026/toonedvolkswagengolfmk1.webp"},
+  {"number": 173, "name": "Ferrari F2004", "series": "HW Starting Grid", "image": "assets/fotos/2026/ferrarif2004.webp"},
+  {"number": 174, "name": "Duck N' Roll", "series": "HW Dirt", "image": "assets/fotos/2026/ducknroll.webp"},
+  {"number": 175, "name": "'94 Audi Avant RS2", "series": "Wagons", "image": "assets/fotos/2026/94audiavantrs2.webp"},
+  {"number": 176, "name": "Subaru Impreza", "series": "HW J-Imports"},
+  {"number": 177, "name": "'88 Mitsubishi Starion", "series": "HW J-Imports", "image": "assets/fotos/2026/88mitsubishistarion.webp"},
+  {"number": 178, "name": "Click Shift", "series": "HW All Drivers Welcome", "image": "assets/fotos/2026/clickshift.webp"},
+  {"number": 179, "name": "Mountain Mauler", "series": "Hot Wheels Let's Race", "image": "assets/fotos/2026/mountainmauler.webp"},
+  {"number": 180, "name": "'55 Chevy", "series": "Cool Classics", "image": "assets/fotos/2026/55chevy.webp"},
+  {"number": 181, "name": "Mercedes-Benz CLA HW", "series": "HW Euro", "image": "assets/fotos/2026/mercedesbenzclahw.webp"},
+  {"number": 182, "name": "Chop 'n Bloc", "series": "Rod Squad", "image": "assets/fotos/2026/chopnbloc.webp"},
+  {"number": 183, "name": "'70 Buick GSX", "series": "HW Torque", "image": "assets/fotos/2026/70buickgsx.webp"},
+  {"number": 184, "name": "'68 Shelby GT500", "series": "HW Torque", "image": "assets/fotos/2026/68shelbygt500.webp"},
+  {"number": 185, "name": "Aston Martin Aramco Formula One Team", "series": "Formula 1", "image": "assets/fotos/2026/astonmartinaramcoformulaoneteam.webp"},
+  {"number": 186, "name": "Amaru GTC", "series": "HW Mods", "image": "assets/fotos/2026/amarugtc.webp"},
+  {"number": 187, "name": "PT Fast", "series": "HW Mods", "image": "assets/fotos/2026/ptfast.webp"},
+  {"number": 188, "name": "'70 Dodge Charger (Tooned)", "series": "Tooned"},
+  {"number": 189, "name": "'11 Corvette Grand Sport", "series": "Then and Now", "image": "assets/fotos/2026/11corvettegrandsport.webp"},
+  {"number": 190, "name": "'82 Toyota Supra", "series": "Then and Now", "image": "assets/fotos/2026/82toyotasupra.webp"},
+  {"number": 191, "name": "'65 Mercury Comet Cyclone", "series": "Drag Racers", "image": "assets/fotos/2026/65mercurycometcyclone.webp"},
+  {"number": 192, "name": "Fiat 500C", "series": "Drag Racers", "image": "assets/fotos/2026/fiat500c.webp"},
+  {"number": 193, "name": "'63 Chevy II", "series": "Compact Kings", "image": "assets/fotos/2026/63chevyii.webp"},
+  {"number": 194, "name": "Lil' Roar", "series": "HW Dirt", "image": "assets/fotos/2026/lilroar.webp"},
+  {"number": 195, "name": "Spider-Mobile", "series": "Screen Time", "image": "assets/fotos/2026/spidermobile.webp"},
+  {"number": 196, "name": "Sweet Driver", "series": "Sweet Rides", "image": "assets/fotos/2026/sweetdriver.webp"},
+  {"number": 197, "name": "Mad Drip", "series": "Sweet Rides", "image": "assets/fotos/2026/maddrip.webp"},
+  {"number": 198, "name": "Toyota AE86 Sprinter Trueno", "series": "HW J-Imports", "image": "assets/fotos/2026/toyotaae86sprintertrueno.webp"},
+  {"number": 199, "name": "Nissan Skyline GT-R (BNR34)", "series": "HW J-Imports", "image": "assets/fotos/2026/nissanskylinegtrbnr34.webp"},
+  {"number": 200, "name": "Punk Rod", "series": "Team Wheels", "image": "assets/fotos/2026/punkrod.webp"},
+  {"number": 201, "name": "1970 Pontiac Firebird", "series": "Team Wheels", "image": "assets/fotos/2026/1970pontiacfirebird.webp"},
+  {"number": 202, "name": "Street Shaker", "series": "Trophy Case", "image": "assets/fotos/2026/streetshaker.webp"},
+  {"number": 203, "name": "Street Shrieker", "series": "Hot Wheels Let's Race", "image": "assets/fotos/2026/streetshrieker.webp"},
+  {"number": 204, "name": "Mod Mill", "series": "Cool Classics", "image": "assets/fotos/2026/modmill.webp"},
+  {"number": 205, "name": "Jaguar XJC V12 Coupe", "series": "HW Euro", "image": "assets/fotos/2026/jaguarxjcv12coupe.webp"},
+  {"number": 206, "name": "Bully Goat", "series": "HW Torque", "image": "assets/fotos/2026/bullygoat.webp"},
+  {"number": 207, "name": "'18 Camaro SS", "series": "HW Torque", "image": "assets/fotos/2026/18camaross.webp"},
+  {"number": 208, "name": "Porsche 911 Carrera RS 2.7", "series": "Then and Now", "image": "assets/fotos/2026/porsche911carrerars27.webp"},
+  {"number": 209, "name": "Mini JCW Electric", "series": "Then and Now", "image": "assets/fotos/2026/minijcwelectric.webp"},
+  {"number": 210, "name": "'19 Mercedes-Benz A-Class", "series": "Compact Kings", "image": "assets/fotos/2026/19mercedesbenzaclass.webp"},
+  {"number": 211, "name": "1972 Datsun Sunny Coupe", "series": "Compact Kings", "image": "assets/fotos/2026/1972datsunsunnycoupe.webp"},
+  {"number": 212, "name": "Hyper Rocker", "series": "HW Dirt", "image": "assets/fotos/2026/hyperrocker.webp"},
+  {"number": 213, "name": "'21 Ford Bronco", "series": "HW Dirt", "image": "assets/fotos/2026/21fordbronco.webp"},
+  {"number": 214, "name": "'68 Corvette Gas Monkey Garage", "series": "Screen Time", "image": "assets/fotos/2026/68corvettegasmonkeygarage.webp"},
+  {"number": 215, "name": "Lil' Mad", "series": "Wagons", "image": "assets/fotos/2026/lilmad.webp"},
+  {"number": 216, "name": "HW Test Ride", "series": "Trophy Case", "image": "assets/fotos/2026/hwtestride.webp"},
+  {"number": 217, "name": "Mad Manga", "series": "Hot Wheels Let's Race", "image": "assets/fotos/2026/madmanga.webp"},
+  {"number": 218, "name": "Alfa Romeo Giulia TI Super", "series": "Cool Classics", "image": "assets/fotos/2026/alfaromeogiuliatisuper.webp"},
+  {"number": 219, "name": "Project Twin Mill", "series": "Cool Classics", "image": "assets/fotos/2026/projecttwinmill.webp"},
+  {"number": 220, "name": "Custom '62 Chevy Pickup", "series": "Rod Squad", "image": "assets/fotos/2026/custom62chevypickup.webp"},
+  {"number": 221, "name": "'96 Dodge Viper GTS", "series": "HW Torque", "image": "assets/fotos/2026/96dodgevipergts.webp"},
+  {"number": 222, "name": "'94 Toyota Supra (Tooned)", "series": "Tooned"},
+  {"number": 223, "name": "2019 Audi TT Safari", "series": "HW Dirt", "image": "assets/fotos/2026/2019audittsafari.webp"},
+  {"number": 224, "name": "1970 Custom Plymouth Roadrunner", "series": "Screen Time", "image": "assets/fotos/2026/1970customplymouthroadrunner.webp"},
+  {"number": 225, "name": "Nissan Maxima Drift Car", "series": "Wagons", "image": "assets/fotos/2026/nissanmaximadriftcar.webp"},
+  {"number": 226, "name": "Salt Streaker", "series": "Team Wheels", "image": "assets/fotos/2026/saltstreaker.webp"},
+  {"number": 227, "name": "'71 Lamborghini Miura SV", "series": "Cool Classics", "image": "assets/fotos/2026/71lamborghinimiurasv.webp"},
+  {"number": 228, "name": "'66 Buick Riviera", "series": "Cool Classics", "image": "assets/fotos/2026/66buickriviera.webp"},
+  {"number": 229, "name": "Ford Model A Custom '31", "series": "Rod Squad", "image": "assets/fotos/2026/fordmodelacustom31.webp"},
+  {"number": 230, "name": "Uncertain-T", "series": "Rod Squad", "image": "assets/fotos/2026/uncertaint.webp"},
+  {"number": 231, "name": "'68 Mercury Cougar", "series": "HW Torque", "image": "assets/fotos/2026/68mercurycougar.webp"},
+  {"number": 232, "name": "Slide-Burn", "series": "HW Torque", "image": "assets/fotos/2026/slideburn.webp"},
+  {"number": 233, "name": "Armored Batmobile", "series": "Batman", "image": "assets/fotos/2026/armoredbatmobile.webp"},
+  {"number": 234, "name": "'23 Ram 1500", "series": "HW Dirt", "image": "assets/fotos/2026/23ram1500.webp"},
+  {"number": 235, "name": "Party Wagon", "series": "Screen Time", "image": "assets/fotos/2026/partywagon.webp"},
+  {"number": 236, "name": "Mickey Mouse Car", "series": "Screen Time", "image": "assets/fotos/2026/mickeymousecar.webp"},
+  {"number": 237, "name": "Circle Tracker", "series": "HW All Drivers Welcome", "image": "assets/fotos/2026/circletracker.webp"},
+  {"number": 238, "name": "Fast Fish", "series": "Team Wheels", "image": "assets/fotos/2026/fastfish.webp"},
+  {"number": 239, "name": "Go-Realla-Fast", "series": "Trophy Case", "image": "assets/fotos/2026/goreallafast.webp"},
+  {"number": 240, "name": "Surf 'N Turf", "series": "Hot Wheels Let's Race", "image": "assets/fotos/2026/surfnturf.webp"},
+  {"number": 241, "name": "1963 Ford Galaxie", "series": "Cool Classics", "image": "assets/fotos/2026/1963fordgalaxie.webp"},
+  {"number": 242, "name": "'96 Chevrolet Impala SS", "series": "HW Torque", "image": "assets/fotos/2026/96chevroletimpalass.webp"},
+  {"number": 243, "name": "Aston Martin DB5 Safari Edition", "series": "HW Dirt", "image": "assets/fotos/2026/astonmartindb5safariedition.webp"},
+  {"number": 244, "name": "Nissan Skyline HT 2000GT-X", "series": "Screen Time"},
+  {"number": 245, "name": "'70 Plymouth AAR Cuda", "series": "HW Torque", "image": "assets/fotos/2026/70plymouthaarcuda.webp"},
+  {"number": 246, "name": "Ridge Crest GT", "series": "HW Torque", "image": "assets/fotos/2026/ridgecrestgt.webp"},
+  {"number": 247, "name": "Gazella GT", "series": "Trophy Case", "image": "assets/fotos/2026/gazellagt.webp"},
+  {"number": 248, "name": "Custom Vanster", "series": "Trophy Case", "image": "assets/fotos/2026/customvanster.webp"},
+  {"number": 249, "name": "'67 Pontiac Firebird 400", "series": "Cool Classics", "image": "assets/fotos/2026/67pontiacfirebird400.webp"},
+  {"number": 250, "name": "Porsche 908-3", "series": "Cool Classics", "image": "assets/fotos/2026/porsche9083.webp"},
+  {"name": "Toyota Supra Chase", "category": "premium", "series": "Fast & Furious Premium", "sku": "JHW78", "aliases": ["Supra Chase"], "variant": "Naranja", "wave": "Mix 4", "waveOrder": 4, "url": "https://allhotwheels.com/car/2026/fast-furious/jhw78/toyota-supra", "image": "https://www.hwcgarage.com/_img/rs:fit:1280:1280/el:1/q:80/plain/s3://media-hwc/public/119253/01_2e8bc783-9ed0-4db1-85f2-35903e47a231.webp"},
+  {"name": "1970 Dodge Charger R/T Chase", "category": "premium", "series": "Fast & Furious Premium", "sku": "JHW74", "aliases": ["Charger chase"], "variant": "Negro", "wave": "Mix 3", "waveOrder": 3, "url": "https://allhotwheels.com/car/2026/fast-furious/jhw74/1970-dodge-charger-r-t", "image": "https://www.hwcgarage.com/_img/rs:fit:1280:1280/el:1/q:80/plain/s3://media-hwc/public/87648/01_f03a4c5c-a55f-4cb8-965d-fa65c0bab800.webp"},
+  {"number": 199, "name": "Nissan Skyline GT-R (BNR34)", "series": "HW J-Imports", "sku": "JJL88", "aliases": ["Nissan R34 Negro 2026"], "variant": "Negro", "url": "https://www.hwcgarage.com/en/vehicle/nissan-skyline-gt-r-bnr34-2026-noir-jjl88", "image": "https://www.hwcgarage.com/_img/rs:fit:1280:1280/el:1/q:80/plain/s3://media-hwc/public/120617/01_71723fe6-256d-43ab-a10b-7e9382d245f3.webp"},
+  {"category": "premium", "name": "Enzo Ferrari", "series": "Boulevard #156", "sku": "JHW22", "aliases": ["Ferrari Enzo"], "url": "https://creations.mattel.com/products/hot-wheels-premium-boulevard-enzo-ferrari-jhw22", "image": "https://images.mattel.net/image/upload/c_scale,w_160/creations-us-prod/files/8202571238d9e231c82ddd514b8dbbfb1920d16d.jpg?v=1786721981"},
+  {"category": "premium", "name": "1995 Mitsubishi Eclipse Chase", "series": "Fast & Furious Premium", "variant": "Verde", "sku": "JHW68", "aliases": ["Eclipse chase"], "wave": "Mix 1", "waveOrder": 1, "url": "https://hotwheelstrackercollection.it/car/Ft1fMqwSce", "image": "https://hotwheelstrackercollection.it/website/proxy_image.php?h=Ft1fMqwSce"}
 ]

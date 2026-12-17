@@ -59,8 +59,8 @@ for model in models:
     time.sleep(0.2)
 
 with open("data/mainline-2026.json", "w", encoding="utf-8") as file:
-    json.dump(models, file, ensure_ascii=False, indent=2)
-    file.write("\n")
+    lines = ("  " + json.dumps(m, ensure_ascii=False) for m in models)
+    file.write("[\n" + ",\n".join(lines) + "\n]\n")
 
 print(f"Fotos guardadas: {saved}")
 print("Sin foto en la wiki:", ", ".join(missing))
