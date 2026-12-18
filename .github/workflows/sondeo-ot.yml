@@ -1,0 +1,19 @@
+name: Sondeo Orange Track
+
+"on":
+  push:
+    branches: [ampliar]
+    paths: ['scripts/sondeo_ot.py', '.github/workflows/sondeo-ot.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 scripts/sondeo_ot.py
