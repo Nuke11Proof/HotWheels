@@ -5,7 +5,7 @@ name: Actualizar 2027
     - cron: '23 5 * * 1'   # lunes
   workflow_dispatch:
   push:
-    branches: [actualizacion-2027]
+    branches: [ampliar]
     paths: ['scripts/actualizar_2027.py', '.github/workflows/actualizar-2027.yml']
 
 permissions:
