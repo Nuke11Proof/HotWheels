@@ -126,11 +126,6 @@
   .count { margin-left: 6px; font-size: .82rem; color: var(--muted); font-weight: 400; }
   .note { margin: 4px 0; font-size: .88rem; color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
   .notes-input { margin-top: 10px; }
-  .admin-form + .admin-form { border-top: 1px solid var(--line); padding-top: 8px; }
-  .admin-tools > summary { padding-block: 4px; }
-  .admin-tools[open] > summary { margin-bottom: 12px; }
-  .admin-member-tools { margin-top: 14px; }
-  .admin-form button { margin-top: 8px; }
   :root { color-scheme: light dark; }
   body { background: linear-gradient(155deg, var(--bg) 45%, color-mix(in srgb, var(--bg), var(--flame) 14%)); min-height: 100vh; }
   main { max-width: 980px; padding: 24px 16px; }
@@ -146,14 +141,14 @@
     background: var(--flame); color: var(--flame-ink); border-color: var(--flame); font-size: 1.05rem;
   }
   .app-nav button[data-view="catalog"][aria-current="page"] { box-shadow: inset 0 -3px var(--found-accent); }
-  .app-nav button[data-view="found"], .app-nav button[data-view="admin"] { justify-self: start; padding-inline: 10px; font-size: .83rem; }
+  .app-nav button[data-view="found"] { justify-self: start; padding-inline: 10px; font-size: .83rem; }
   .view-header { padding: 18px; margin-bottom: 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
   .view-header h2 { margin: 0; padding: 0; border: 0; font-size: clamp(1.25rem, 3vw, 1.55rem); }
   .view-header p { margin: 4px 0 0; color: var(--muted); }
   .view-header.has-action, .search-entry { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
   #view-mine .view-header { border-top: 4px solid var(--personal-accent); }
   #view-group .view-header { border-top: 4px solid var(--group-accent); }
-  #view-catalog .view-header, #view-admin .view-header { border-top: 4px solid var(--flame); }
+  #view-catalog .view-header { border-top: 4px solid var(--flame); }
   #view-found .view-header { border-top: 4px solid var(--found-accent); }
   #mine-list .search-entry, #group-list .search-entry { justify-content: flex-start; }
   .group-stats { display: grid; gap: 14px; margin-bottom: 14px; }
@@ -173,8 +168,6 @@
   .catalog-guide ol { margin: 8px 0 12px; padding-left: 22px; }
   .manual-entry[open] summary { margin-bottom: 8px; }
   .search-actions { display: flex; flex-wrap: wrap; gap: 6px; }
-  #whatsapp-claim-form .search-actions { margin-top: 10px; gap: 8px; }
-  #whatsapp-claim-msg:empty { display: none; }
   .search-entry > div { min-width: 0; overflow-wrap: anywhere; }
   .search-entry .count { display: block; margin-left: 0; }
   .catalog-results { list-style: none; padding: 0; margin: 8px 0 0; }
@@ -197,8 +190,7 @@
     .app-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .app-nav button,
     .app-nav button[data-view="catalog"],
-    .app-nav button[data-view="found"],
-    .app-nav button[data-view="admin"] {
+    .app-nav button[data-view="found"] {
       justify-self: stretch; padding: 8px; font-size: .95rem; overflow-wrap: normal;
     }
   }
@@ -216,13 +208,8 @@
   <section id="auth" class="card" hidden>
     <div class="tabs">
       <button id="tab-login" aria-pressed="true" type="button">Entrar</button>
-      <button id="tab-register" aria-pressed="false" type="button">Crear cuenta</button>
     </div>
     <form id="auth-form">
-      <div id="nick-wrap" hidden>
-        <label for="nickname">Nombre que verá el grupo</label>
-        <input id="nickname" autocomplete="nickname" maxlength="24" placeholder="Ej.: Amiguete1, Amiguete2…">
-      </div>
       <label for="email">Email</label>
       <input id="email" type="email" autocomplete="email" required>
       <label for="password">Contraseña (mínimo 6 caracteres)</label>
@@ -251,23 +238,8 @@
       <button type="button" data-view="mine" aria-controls="view-mine" aria-current="page">Mis búsquedas</button>
       <button type="button" data-view="group" aria-controls="view-group">Grupo</button>
       <button type="button" data-view="found" aria-controls="view-found">Encontrados</button>
-      <button type="button" data-view="admin" aria-controls="view-admin" id="admin-nav" hidden>Administración</button>
     </nav>
     <p class="msg" id="list-msg" role="status" hidden></p>
-    <section class="card" id="whatsapp-claim" aria-labelledby="whatsapp-title" hidden>
-      <h2 id="whatsapp-title">¿Ya estabas en la lista de WhatsApp?</h2>
-      <form id="whatsapp-claim-form">
-        <label for="whatsapp-name">Elige tu nombre para recuperar tus búsquedas</label>
-        <select id="whatsapp-name" required></select>
-        <div class="search-actions">
-          <button type="submit">Esta persona soy yo</button>
-          <button type="button" id="whatsapp-skip" class="ghost">Ahora no</button>
-        </div>
-        <p class="msg" id="whatsapp-claim-msg" role="status"></p>
-      </form>
-    </section>
-    <p class="msg ok" id="whatsapp-success" role="status" hidden></p>
-
     <section id="view-mine" aria-labelledby="mine-title">
       <div class="view-header has-action">
         <div>
@@ -277,68 +249,6 @@
         <button type="button" id="open-catalog" aria-controls="view-catalog">+ Buscar en catálogo</button>
       </div>
       <div class="card" id="mine-list"></div>
-    </section>
-
-    <section id="view-admin" aria-labelledby="admin-title" hidden>
-      <div class="view-header"><h2 id="admin-title">Administración</h2></div>
-      <section class="card" aria-labelledby="admin-members-title">
-        <h2 id="admin-members-title">Búsquedas de miembros</h2>
-        <label for="admin-member">Persona</label>
-        <select id="admin-member" disabled><option value="">Selecciona una persona</option></select>
-        <p class="msg" id="admin-member-msg" role="status"></p>
-        <div id="admin-member-tools" class="admin-member-tools" hidden>
-          <details id="admin-picker" class="admin-tools">
-            <summary>Añadir desde el catálogo</summary>
-            <div class="catalog-filters">
-              <div><label for="admin-category">Categoría</label><select id="admin-category"></select></div>
-              <div><label for="admin-year">Año</label><select id="admin-year">
-                <option value="2027">2027 · parcial</option><option value="2026">2026</option><option value="2025">2025</option>
-              </select></div>
-            </div>
-            <label for="admin-query">Busca por nombre, número o referencia</label>
-            <input id="admin-query" type="search" autocomplete="off">
-            <p id="admin-catalog-status" class="empty" role="status"></p>
-            <ul class="catalog-results" id="admin-results"></ul>
-            <button type="button" id="admin-more" class="ghost small" hidden>Mostrar más modelos</button>
-          </details>
-          <h3>Pendientes</h3>
-          <ul class="catalog-results" id="admin-pending"></ul>
-        </div>
-      </section>
-      <details class="card admin-tools" id="admin-history">
-        <summary>Historial de cambios</summary>
-        <p class="msg" id="admin-history-msg" role="status"></p>
-        <ul class="catalog-results" id="admin-history-list"></ul>
-        <button type="button" class="ghost small" id="admin-history-more" hidden>Ver cambios anteriores</button>
-      </details>
-      <details class="card admin-tools" id="admin-catalog-tools">
-        <summary>Gestionar catálogo</summary>
-        <form class="admin-form" id="section-form">
-          <label for="section-name">Nombre de la nueva sección</label>
-          <input id="section-name" maxlength="60" required>
-          <button type="submit">Crear sección</button>
-          <p class="msg" id="section-msg" role="status"></p>
-        </form>
-        <form class="admin-form" id="product-form">
-          <label for="product-section">Sección del producto</label>
-          <select id="product-section" required></select>
-          <label for="product-name">Nombre del producto</label>
-          <input id="product-name" maxlength="80" required>
-          <button type="submit">Añadir al catálogo</button>
-          <p class="msg" id="product-msg" role="status"></p>
-        </form>
-      </details>
-      <details class="card admin-tools" id="admin-import-tools">
-        <summary>Importar desde WhatsApp</summary>
-        <form class="admin-form" id="whatsapp-import-form">
-          <label for="whatsapp-text">Lista de WhatsApp</label>
-          <textarea id="whatsapp-text" rows="6" maxlength="20000" placeholder="Pega la lista de WhatsApp" required></textarea>
-          <button type="button" id="whatsapp-preview-button">Revisar lista</button>
-          <button type="submit" id="whatsapp-import-button" hidden>Importar lista</button>
-          <ul id="whatsapp-preview" hidden></ul>
-          <p class="msg" id="whatsapp-import-msg" role="status"></p>
-        </form>
-      </details>
     </section>
 
     <section id="view-catalog" aria-labelledby="catalog-title" hidden>
@@ -434,18 +344,6 @@
         <p id="group-count"></p>
       </div>
       <div class="card" id="group-list"></div>
-      <aside class="group-stats" id="group-stats" aria-label="Estadísticas del grupo" hidden>
-        <section class="card">
-          <h2>Quién busca más</h2>
-          <p>Modelos pendientes por persona</p>
-          <ul class="group-chart" id="group-people"></ul>
-        </section>
-        <section class="card">
-          <h2>Categorías más buscadas</h2>
-          <p>Una búsqueda por persona y modelo</p>
-          <ul class="group-chart" id="group-categories"></ul>
-        </section>
-      </aside>
     </section>
 
     <section id="view-found" aria-labelledby="found-title" hidden>
@@ -503,7 +401,6 @@ const completedGuides = new Set();
 const mainlineLoading = new Map();
 const MAINLINE_PAGE_SIZE = 20;
 let mainlineLimit = MAINLINE_PAGE_SIZE;
-let mode = "login";   // login | register
 
 // ---------- tiny DOM helper (uses textContent, so user text is never HTML) ----------
 function h(tag, props, ...children) {
@@ -543,35 +440,13 @@ function niceError(err) {
 }
 
 // ---------- AUTH ----------
-function setMode(m) {
-  mode = m;
-  $("tab-login").setAttribute("aria-pressed", m === "login");
-  $("tab-register").setAttribute("aria-pressed", m === "register");
-  $("nick-wrap").hidden = m !== "register";
-  $("nickname").required = m === "register";
-  $("auth-submit").textContent = m === "login" ? "Entrar" : "Crear cuenta";
-  $("password").autocomplete = m === "login" ? "current-password" : "new-password";
-  $("forgot").hidden = m !== "login";
-  setMsg("auth-msg", "");
-}
-$("tab-login").addEventListener("click", () => setMode("login"));
-$("tab-register").addEventListener("click", () => setMode("register"));
-
 $("auth-form").addEventListener("submit", async (e) => {
   e.preventDefault();
   setMsg("auth-msg", "");
   const email = $("email").value.trim();
   const password = $("password").value;
-  let res;
-  if (mode === "login") {
-    res = await sb.auth.signInWithPassword({ email, password });
-  } else {
-    const nickname = $("nickname").value.trim();
-    if (!nickname) return setMsg("auth-msg", "Escribe un nombre.");
-    res = await sb.auth.signUp({ email, password, options: { data: { nickname } } });
-  }
+  const res = await sb.auth.signInWithPassword({ email, password });
   if (res.error) return setMsg("auth-msg", niceError(res.error));
-  if (!res.data.session) return setMsg("auth-msg", "Cuenta creada. Revisa tu correo y sigue el enlace de confirmación para entrar.");
   await boot();
 });
 
@@ -580,23 +455,11 @@ async function logout() {
   me = null; wants = []; products = []; categories = DEFAULT_CATEGORIES;
   $("add-form").reset();
   $("notes-input").open = false;
-  $("admin-nav").hidden = true;
-  resetAdmin();
   showView("mine");
   $("manual-entry").open = false;
   $("catalog-guide").hidden = true;
-  $("section-form").reset();
-  $("whatsapp-import-form").reset();
-  resetWhatsAppPreview();
-  $("whatsapp-claim").hidden = true;
-  $("whatsapp-success").hidden = true;
-  $("whatsapp-name").replaceChildren();
-  $("product-form").reset();
   $("lists").replaceChildren();
   $("group-list").replaceChildren();
-  $("group-stats").hidden = true;
-  $("group-people").replaceChildren();
-  $("group-categories").replaceChildren();
   $("group-count").textContent = "";
   $("mine-list").replaceChildren();
   $("mainline-query").value = "";
@@ -605,7 +468,7 @@ async function logout() {
   $("mainline-results").replaceChildren();
   mainlineLimit = MAINLINE_PAGE_SIZE;
   $("found-list").replaceChildren();
-  for (const id of ["add-msg", "section-msg", "product-msg"]) setMsg(id, "");
+  for (const id of ["add-msg"]) setMsg(id, "");
   showAuth();
 }
 
@@ -673,142 +536,14 @@ async function loadWants() {
   if (!wr.error) wants = wr.data;
   if (!pr.error) products = pr.data;
   if (!cr.error && cr.data.length) categories = cr.data;
-  for (const id of ["category", "product-section", "admin-category"]) {
+  for (const id of ["category"]) {
     const select = $(id);
     const selected = select.value;
     select.replaceChildren(...categories.map((cat) => h("option", { value: cat.id }, cat.label)));
     if (categories.some((cat) => cat.id === selected)) select.value = selected;
   }
   render();
-  renderAdminCatalog();
 }
-
-function parseWhatsAppList(text) {
-  const entries = [];
-  const issues = [];
-  let category = "";
-  let sharedItem = "";
-  let notes = "";
-  for (const [index, original] of text.split(/\r?\n/).entries()) {
-    const line = original.replace(/[\u200b-\u200f\u2060\ufeff]/g, "").replace(/[\\*]/g, "").trim();
-    if (!line) continue;
-    const numbered = /^(?:[-•–—]|\d+[.)])\s*/u.test(line);
-    const content = (numbered ? line.replace(/^(?:[-•–—]|\d+[.)])\s*/u, "") : line)
-      .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N})]+$/gu, "").trim();
-    if (!content) continue;
-    const heading = !numbered && content.match(/^(?:lista\s+)?(básicos|basicos|team transport|premium|silver(?: series)?|collector|reservas)(?:\s*:\s*|\s+|$)(.*)$/i);
-    if (heading) {
-      const keys = { basicos: "basicos", "team transport": "team_transport", premium: "premium",
-        silver: "silver", "silver series": "silver", collector: "collector", reservas: "reservas" };
-      category = keys[searchKey(heading[1])];
-      const shared = heading[2].match(/^(.*?)(?:\s*\((.+)\))?$/);
-      sharedItem = shared[1].trim();
-      notes = shared[2] || "";
-      continue;
-    }
-    const separator = content.indexOf(":");
-    const inferred = separator === -1 && !sharedItem
-      ? content.match(/^(.+?)\s+((?:tt\b|team transport\b|supra\b|charger\b|eclipse\b|ferrari\b).*)$/i) : null;
-    const name = (separator >= 0 ? content.slice(0, separator) : inferred?.[1] || content).trim();
-    const models = separator >= 0 ? content.slice(separator + 1).split(",") : [inferred?.[2] || sharedItem];
-    if (!category || !name || name.length > 80 || models.some((model) => !model.trim() || model.trim().length > 80)) {
-      issues.push("Línea " + (index + 1) + ": " + content);
-      continue;
-    }
-    for (const model of models) entries.push({ name, category, item: model.trim(), notes });
-  }
-  return { entries, issues };
-}
-
-let whatsappEntries = [];
-function resetWhatsAppPreview() {
-  whatsappEntries = [];
-  $("whatsapp-preview").replaceChildren();
-  $("whatsapp-preview").hidden = true;
-  $("whatsapp-import-button").hidden = true;
-  setMsg("whatsapp-import-msg", "");
-}
-
-$("whatsapp-text").addEventListener("input", resetWhatsAppPreview);
-$("whatsapp-preview-button").addEventListener("click", async () => {
-  if (!me?.is_admin) return;
-  resetWhatsAppPreview();
-  const { entries, issues } = parseWhatsAppList($("whatsapp-text").value);
-  if (issues.length || !entries.length || entries.length > 500) {
-    return setMsg("whatsapp-import-msg", issues.length
-      ? "Revisa las líneas sin interpretar. Usa «Nombre: modelo». " + issues.slice(0, 5).join(" · ")
-      : "Incluye entre 1 y 500 búsquedas.");
-  }
-  const source = $("whatsapp-text").value;
-  const profile = me;
-  await Promise.all(catalogYears.map(loadMainline));
-  if (source !== $("whatsapp-text").value || profile !== me) return;
-  whatsappEntries = entries;
-  const labels = new Map(categories.map((category) => [category.id, category.label]));
-  const preview = $("whatsapp-preview");
-  preview.replaceChildren(...entries.map(({ name, category, item, notes }) => {
-    const model = catalogModels.get(productKey(category, item));
-    return h("li", {}, name + " · " + (labels.get(category) || category) + " · " + (model?.name || item), model?.variant ? " · " + model.variant : "",
-      model?.url ? h("a", { href: model.url, target: "_blank", rel: "noopener noreferrer" }, " · Ver ficha") : " · Sin ficha",
-      model?.image ? " · Con foto" : " · Sin foto", notes ? " (" + notes + ")" : "");
-  }));
-  preview.hidden = false;
-  $("whatsapp-import-button").hidden = false;
-  setMsg("whatsapp-import-msg", entries.length + " búsquedas para revisar.", true);
-});
-
-$("whatsapp-import-form").addEventListener("submit", async (event) => {
-  event.preventDefault();
-  if (!me?.is_admin || !whatsappEntries.length || $("whatsapp-import-button").disabled) return;
-  const button = $("whatsapp-import-button");
-  button.disabled = true;
-  try {
-    const { data, error } = await sb.rpc("import_whatsapp_searches", { entries: whatsappEntries });
-    if (error) return setMsg("whatsapp-import-msg", niceError(error));
-    $("whatsapp-import-form").reset();
-    resetWhatsAppPreview();
-    setMsg("whatsapp-import-msg", data + " búsquedas nuevas importadas.", true);
-    await loadWants();
-  } finally {
-    button.disabled = false;
-  }
-});
-
-async function loadWhatsAppNames() {
-  const profile = me;
-  const { data, error } = await sb.rpc("list_whatsapp_names");
-  if (me !== profile || error || !data?.length) return;
-  $("whatsapp-name").replaceChildren(h("option", { value: "" }, "Selecciona tu nombre"),
-    ...data.map((person) => h("option", { value: person.name_key }, displayName(person.name))));
-  setMsg("whatsapp-claim-msg", "");
-  $("whatsapp-claim").hidden = false;
-}
-
-$("whatsapp-skip").addEventListener("click", () => {
-  $("whatsapp-claim").hidden = true;
-});
-
-$("whatsapp-claim-form").addEventListener("submit", async (event) => {
-  event.preventDefault();
-  const name = $("whatsapp-name").value;
-  const button = event.submitter;
-  if (!me || !name || button.disabled) return;
-  if (!confirm("¿Vincular este nombre de WhatsApp a tu cuenta?")) return;
-  const profile = me;
-  button.disabled = true;
-  try {
-    const { data, error } = await sb.rpc("claim_whatsapp_searches", { selected_name: name });
-    if (me !== profile) return;
-    if (error) return setMsg("whatsapp-claim-msg", niceError(error));
-    $("whatsapp-claim").hidden = true;
-    $("whatsapp-success").hidden = false;
-    setMsg("whatsapp-success", data ? data + " búsquedas añadidas a tu cuenta." : "Nombre de WhatsApp vinculado.", true);
-    await loadWants();
-    if (me === profile) showView("mine");
-  } finally {
-    button.disabled = false;
-  }
-});
 
 async function addWant(category, item, notes = "") {
   const values = { category, item };
@@ -826,35 +561,6 @@ function renderNote(w, nick) {
 for (const [id, open] of [["expand-all", true], ["collapse-all", false]]) {
   $(id).addEventListener("click", () => {
     for (const section of $("lists").children) section.open = open;
-  });
-}
-
-for (const [type, table] of [["section", "categories"], ["product", "products"]]) {
-  $(type + "-form").addEventListener("submit", async (event) => {
-    event.preventDefault();
-    if (!me?.is_admin) return;
-    const field = $(type + "-name");
-    const name = field.value.trim();
-    if (!name) return setMsg(type + "-msg", "Escribe un nombre.");
-    const category = $("product-section").value;
-    const duplicate = type === "section"
-      ? categories.some((cat) => cat.label.replace(/^\p{Extended_Pictographic}\s*/u, "").toLowerCase() === name.toLowerCase())
-      : products.some((product) => product.category === category && product.name.trim().toLowerCase() === name.toLowerCase());
-    if (duplicate) return setMsg(type + "-msg", "Ese nombre ya existe aquí.");
-    const values = type === "section"
-      ? { label: name }
-      : { category, name };
-    const button = event.submitter;
-    if (button) button.disabled = true;
-    try {
-      const { error } = await sb.from(table).insert(values);
-      if (error) return setMsg(type + "-msg", error.code === "23505" ? "Ese nombre ya existe aquí." : error.message);
-      field.value = "";
-      setMsg(type + "-msg", type === "section" ? "Sección creada." : "Producto añadido al catálogo.", true);
-      await loadWants();
-    } finally {
-      if (button) button.disabled = false;
-    }
   });
 }
 
@@ -1060,199 +766,7 @@ $("mainline-more").addEventListener("click", () => {
   renderMainline();
 });
 
-let adminPending = [];
-let adminMemberSequence = 0;
-let adminLimit = MAINLINE_PAGE_SIZE;
-let adminBusy = false;
-let adminHistoryCursor = null;
-let adminHistorySequence = 0;
-
-function resetAdmin() {
-  adminMemberSequence++;
-  adminHistorySequence++;
-  adminPending = [];
-  adminBusy = false;
-  for (const id of ["admin-pending", "admin-results", "admin-history-list"]) $(id).replaceChildren();
-  for (const id of ["admin-member-msg", "admin-history-msg", "admin-catalog-status"]) setMsg(id, "");
-  for (const id of ["admin-picker", "admin-history", "admin-catalog-tools", "admin-import-tools"]) $(id).open = false;
-  $("admin-member").replaceChildren(h("option", { value: "" }, "Selecciona una persona"));
-  $("admin-member").disabled = true;
-  $("admin-member-tools").hidden = true;
-  $("admin-history-more").hidden = true;
-  $("admin-query").value = "";
-}
-
-async function loadAdminMembers() {
-  if (!me?.is_admin) return;
-  const profile = me;
-  const { data, error } = await sb.rpc("admin_searches");
-  if (me !== profile) return;
-  if (error) return setMsg("admin-member-msg", niceError(error));
-  const select = $("admin-member");
-  const previous = select.value;
-  select.replaceChildren(h("option", { value: "" }, "Selecciona una persona"),
-    ...data.map(({ id, nickname }) => h("option", { value: id }, displayName(nickname))));
-  select.disabled = !data.length || adminBusy;
-  if (data.some(({ id }) => id === previous)) select.value = previous;
-  if (previous) await loadAdminPending();
-  else setMsg("admin-member-msg", data.length ? "" : "Todavía no hay cuentas registradas.");
-}
-
-async function loadAdminPending() {
-  const member = $("admin-member").value;
-  const sequence = ++adminMemberSequence;
-  adminPending = [];
-  $("admin-member-tools").hidden = true;
-  setMsg("admin-member-msg", member ? "Cargando búsquedas…" : "");
-  if (!me?.is_admin || !member) return false;
-  const { data, error } = await sb.rpc("admin_searches", { member });
-  if (sequence !== adminMemberSequence) return false;
-  if (error) {
-    setMsg("admin-member-msg", niceError(error));
-    return false;
-  }
-  adminPending = data;
-  $("admin-member-tools").hidden = false;
-  renderAdminPending();
-  renderAdminCatalog();
-  setMsg("admin-member-msg", "");
-  return true;
-}
-
-function renderAdminPending() {
-  const member = $("admin-member").value;
-  const labels = new Map(categories.map(({ id, label }) => [id, label]));
-  $("admin-pending").replaceChildren(...(adminPending.length ? adminPending.map((want) => {
-    const model = catalogModelForWant(want);
-    return h("li", { class: "item search-entry" }, catalogThumbnail(model || { name: want.item }),
-      h("div", { class: "search-copy" }, h("div", { class: "item-name" }, want.item),
-        h("span", { class: "count" }, labels.get(want.category) || want.category),
-        want.notes ? h("p", { class: "note" }, want.notes) : ""),
-      h("button", { type: "button", class: "ghost small", disabled: adminBusy,
-        "aria-label": "Quitar " + want.item,
-        onclick: () => changeAdminSearch(member, want.item, { remove_id: want.id })
-      }, "Quitar"));
-  }) : [h("li", { class: "empty" }, "Esta persona no tiene búsquedas pendientes.")]));
-}
-
-function renderAdminCatalog() {
-  const member = $("admin-member").value;
-  if (!me?.is_admin || !member || $("admin-member-tools").hidden || !$("admin-picker").open) return;
-  const year = $("admin-year").value;
-  const category = $("admin-category").value;
-  const query = searchKey($("admin-query").value);
-  const models = mainline.get(year);
-  const releases = matchingModels(models || [], category, query).map((model) => ({ model, item: catalogItem(model, year) }));
-  const releaseKeys = new Set(releases.map(({ item }) => productKey(category, item)));
-  const custom = products.filter((product) => product.category === category && !releaseKeys.has(productKey(category, product.name))
-    && query.split(/\s+/).every((token) => searchKey(product.name).includes(token)))
-    .map(({ name }) => ({ item: name, model: catalogModels.get(productKey(category, name)) || { name } }));
-  const matches = [...releases, ...custom];
-  const assigned = new Set(adminPending.filter((want) => want.category === category)
-    .flatMap((want) => [productKey(category, want.item), catalogModelForWant(want)?.key]));
-  $("admin-catalog-status").textContent = models
-    ? (matches.length ? matches.length + (matches.length === 1 ? " modelo" : " modelos") : "No hay modelos que coincidan.")
-    : mainlineLoading.has(year) ? "Cargando catálogo…" : "No se pudo cargar este año. Vuelve a abrir el selector para reintentar.";
-  $("admin-more").hidden = matches.length <= adminLimit;
-  $("admin-results").replaceChildren(...matches.slice(0, adminLimit).map(({ model, item }) => {
-    const alreadyOpen = assigned.has(productKey(category, item)) || (model.key && assigned.has(model.key));
-    return catalogResult(model, h("button", { type: "button", class: "ghost small", disabled: adminBusy || !!alreadyOpen,
-      onclick: () => changeAdminSearch(member, item, { search_category: category, search_item: item })
-    }, alreadyOpen ? "Apuntado" : "+ Añadir"));
-  }));
-}
-
-async function loadAdminCatalog() {
-  if (!me?.is_admin || !$("admin-picker").open) return;
-  const loading = loadMainline($("admin-year").value);
-  renderAdminCatalog();
-  await loading;
-  renderAdminCatalog();
-}
-
-async function changeAdminSearch(member, item, change) {
-  if (!me?.is_admin || adminBusy || !member || member !== $("admin-member").value) return;
-  const profile = me;
-  const select = $("admin-member");
-  const name = select.selectedOptions[0].textContent;
-  const removing = !!change.remove_id;
-  if (removing && !confirm("¿Quitar «" + item + "» de las búsquedas de " + name + "?")) return;
-  adminBusy = select.disabled = true;
-  renderAdminPending();
-  renderAdminCatalog();
-  setMsg("admin-member-msg", "Guardando cambio…");
-  try {
-    const { error } = await sb.rpc("admin_change_search", { member, ...change });
-    if (me !== profile) return;
-    if (error) {
-      setMsg("admin-member-msg", error.code === "23505" ? "Esta persona ya tiene apuntado ese modelo." : niceError(error));
-      return;
-    }
-    if ($("admin-history").open) loadAdminHistory();
-    const [refreshed] = await Promise.all([loadAdminPending(), loadWants()]);
-    if (refreshed && me === profile && member === select.value) {
-      setMsg("admin-member-msg", removing ? "Búsqueda retirada." : "Modelo añadido a las búsquedas de " + name + ".", true);
-    }
-  } finally {
-    if (me === profile) {
-      adminBusy = select.disabled = false;
-      renderAdminPending();
-      renderAdminCatalog();
-    }
-  }
-}
-
-async function loadAdminHistory(append = false) {
-  if (!me?.is_admin) return;
-  const sequence = ++adminHistorySequence;
-  const more = $("admin-history-more");
-  more.disabled = true;
-  setMsg("admin-history-msg", "Cargando historial…");
-  let query = sb.from("admin_want_log").select("id,changed_at,action,admin_name,member_name,item,category")
-    .order("id", { ascending: false }).limit(21);
-  if (append) query = query.lt("id", adminHistoryCursor);
-  const { data, error } = await query;
-  if (sequence !== adminHistorySequence) return;
-  more.disabled = false;
-  if (error) return setMsg("admin-history-msg", niceError(error));
-  setMsg("admin-history-msg", append || data.length ? "" : "Todavía no hay cambios registrados.");
-  const labels = new Map(categories.map(({ id, label }) => [id, label]));
-  const list = $("admin-history-list");
-  if (!append) list.replaceChildren();
-  const rows = data.slice(0, 20);
-  for (const row of rows) {
-    const date = new Date(row.changed_at).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" });
-    list.append(h("li", { class: "item" }, h("div", { class: "item-name" }, row.item),
-      h("div", {}, displayName(row.admin_name) + (row.action === "add" ? " añadió el modelo a " : " retiró el modelo de ") + displayName(row.member_name)),
-      h("span", { class: "count" }, [date, labels.get(row.category) || row.category].join(" · "))));
-  }
-  adminHistoryCursor = rows.at(-1)?.id;
-  more.hidden = data.length <= 20;
-}
-
-$("admin-member").addEventListener("change", loadAdminPending);
-$("admin-picker").addEventListener("toggle", loadAdminCatalog);
-$("admin-year").addEventListener("change", () => {
-  adminLimit = MAINLINE_PAGE_SIZE;
-  loadAdminCatalog();
-});
-for (const [id, event] of [["admin-category", "change"], ["admin-query", "input"]]) {
-  $(id).addEventListener(event, () => {
-    adminLimit = MAINLINE_PAGE_SIZE;
-    renderAdminCatalog();
-  });
-}
-$("admin-more").addEventListener("click", () => {
-  adminLimit += MAINLINE_PAGE_SIZE;
-  renderAdminCatalog();
-});
-$("admin-history").addEventListener("toggle", () => {
-  if ($("admin-history").open) loadAdminHistory();
-});
-$("admin-history-more").addEventListener("click", () => loadAdminHistory(true));
-
 function showView(view) {
-  if (view === "admin" && !me?.is_admin) return;
   for (const button of $("app-nav").children) {
     const active = button.dataset.view === view;
     $("view-" + button.dataset.view).hidden = !active;
@@ -1260,7 +774,6 @@ function showView(view) {
     else button.removeAttribute("aria-current");
   }
   if (view === "catalog") loadMainline();
-  if (view === "admin") loadAdminMembers();
 }
 
 for (const button of $("app-nav").children) {
@@ -1341,7 +854,6 @@ function renderGroup() {
   }
 
   $("group-count").textContent = groups.size === 1 ? "1 modelo buscado" : groups.size + " modelos buscados";
-  renderGroupStats(groups, labels);
   box.replaceChildren();
   if (!groups.size) {
     box.append(h("p", { class: "empty" }, "Todavía no hay búsquedas pendientes."));
@@ -1371,40 +883,6 @@ function renderGroup() {
         model?.url ? h("a", { href: model.url, target: "_blank", rel: "noopener noreferrer", class: "count" }, "Ver referencia") : "", chips,
         ...names.map(({ name, want }) => renderNote(want, name)))));
   }
-}
-
-function renderGroupStats(groups, labels) {
-  const people = new Map();
-  const totals = new Map();
-  for (const group of groups.values()) {
-    for (const [id, { name, want }] of group.people) {
-      if (!people.has(id)) people.set(id, { name, count: 0, categories: new Map() });
-      const person = people.get(id);
-      person.count++;
-      person.categories.set(want.category, (person.categories.get(want.category) || 0) + 1);
-      totals.set(want.category, (totals.get(want.category) || 0) + 1);
-    }
-  }
-
-  const rank = (a, b) => b.count - a.count || a.name.localeCompare(b.name, "es");
-  const categoriesByCount = (counts) => [...counts].map(([id, count]) => ({
-    name: labels.get(id) || id, count
-  })).sort(rank);
-  const leaders = [...people.values()].sort(rank).slice(0, 5).map((person) => {
-    const categories = categoriesByCount(person.categories);
-    const favorites = categories.filter(({ count }) => count === categories[0].count);
-    return { ...person, detail: favorites.map(({ name, count }) => name + " (" + count + ")").join(" · ") };
-  });
-
-  for (const [id, rows] of [["group-people", leaders], ["group-categories", categoriesByCount(totals)]]) {
-    $(id).replaceChildren(...rows.map(({ name, count, detail }) => h("li", {},
-      h("div", { class: "group-chart-label" }, h("span", {}, name), h("strong", {}, String(count))),
-      detail ? h("span", { class: "group-chart-detail" }, detail) : "",
-      h("div", { class: "group-bar", "aria-hidden": "true" },
-        h("span", { style: "width:" + (100 * count / rows[0].count) + "%" }))
-    )));
-  }
-  $("group-stats").hidden = !groups.size;
 }
 
 function render() {
@@ -1516,14 +994,12 @@ async function boot() {
   );
   who.hidden = false;
 
-  $("admin-nav").hidden = !me.is_admin;
   const firstVisit = !hasSeenGuide(me.id);
   $("catalog-guide").hidden = !firstVisit;
   await loadWants();
   if (me && !recovering) {
     showView(wants.some((w) => w.user_id === me.id && w.status === "open") ? "mine" : "catalog");
     $("app").hidden = false;
-    loadWhatsAppNames();
   }
 }
 
@@ -1534,7 +1010,6 @@ setInterval(() => { if (!document.hidden && me) loadWants(); }, 30000);
 if (!SUPABASE_URL.startsWith("https://")) {
   document.body.prepend(h("p", { class: "msg", style: "padding:16px" }, "Falta configurar SUPABASE_URL y SUPABASE_ANON_KEY en el código."));
 }
-setMode("login");
 boot();
 </script>
 </body>
