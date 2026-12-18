@@ -47,6 +47,12 @@ if len(items) < 50:
 models = json.load(open(FILE, encoding="utf-8"))
 known = {m["sku"].upper() for m in models if m.get("sku")}
 added, skipped = [], []
+# Misma caja = mismo nombre y orden que ya usa el catálogo (p. ej. «Caja D · adelanto»).
+waves = {}
+for m in models:
+    match = re.match(r"Caja ([A-F])", m.get("wave") or "")
+    if match and m.get("waveOrder"):
+        waves.setdefault(match.group(1), (m["wave"], m["waveOrder"]))
 for url, name in items:
     sku = url.rsplit("-", 1)[-1].upper()
     if sku in known:
@@ -71,7 +77,8 @@ for url, name in items:
              "number": int(found.group(2))}
     if not re.search(r"\((?:\d+(?:st|nd|rd|th)|\w+) Color", full_name, re.I):
         model["image"] = f"https://www.unnew.co.za/wp-content/uploads/hw2027/hw2027-{slug(full_name)}.jpg"
-    model.update(wave=f"Caja {case}", waveOrder=ord(case) - 64)
+    wave, order = waves.get(case, (f"Caja {case}", ord(case) - 64))
+    model.update(wave=wave, waveOrder=order)
     models.append(model)
     known.add(model["sku"])
     added.append(f"{full_name} · {model['series']} · Caja {case}" + ("" if "image" in model else " · sin foto"))
