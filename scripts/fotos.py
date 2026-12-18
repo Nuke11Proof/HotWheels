@@ -22,6 +22,18 @@ def key(text):
     return re.sub(r"[^a-z0-9]", "", unescape(text).lower())
 
 
+# Modelos que en la wiki se llaman de otra forma.
+ALIASES = {
+    "Chevy Blazer 4x4": "Chevy Blazer 4×4",
+    "Batmobile (The Batman)": "Batmobile",
+    "'20 Ford Mustang Shelby GT500": "2020 Ford Mustang Shelby GT500",
+    "'18 Honda Civic Type R": "2018 Honda Civic Type R",
+    "HW Braille Racer - Twin Mill": "Braille Racer - Twin Mill",
+    "Mazda RX-3 (Tooned)": "Mazda RX-3",
+    "Subaru Impreza": "Subaru Impreza WRX",
+    "'70 Dodge Charger (Tooned)": "'70 Dodge Charger",
+}
+
 rows = re.findall(r"<tr[^>]*>.*?</tr>", html, re.S)
 photos = {}
 for row in rows:
@@ -40,7 +52,7 @@ saved, failed, missing = 0, [], []
 for model in models:
     if model.get("image"):
         continue  # no se pisan las fotos que ya había
-    url = photos.get(key(model["name"]))
+    url = photos.get(key(model["name"])) or photos.get(key(ALIASES.get(model["name"], "")))
     if not url:
         missing.append(model["name"])
         continue
