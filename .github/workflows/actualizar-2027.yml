@@ -23,6 +23,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: Instalar Pillow
+        run: python3 -m pip install --quiet --break-system-packages pillow || python3 -m pip install --quiet pillow
+
       - name: Actualizar 2027 desde Orange Track
         run: python3 scripts/actualizar_2027.py ${{ github.ref_name != 'main' && '--dry' || '' }}
 

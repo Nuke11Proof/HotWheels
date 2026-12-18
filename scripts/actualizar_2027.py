@@ -11,7 +11,13 @@ import sys
 import time
 import urllib.request
 from html import unescape
+from io import BytesIO
 from pathlib import Path
+
+try:
+    from PIL import Image
+except ImportError:  # sin Pillow se guardan tal cual
+    Image = None
 
 URL = "https://orangetrackdiecast.com/2027-hot-wheels-master-list-of-all-lines/"
 HOST = "orangetrackdiecast.com"
@@ -30,6 +36,20 @@ def get(url):
             print("reintento", attempt + 1, url[-60:], error)
             time.sleep(10)
     return None, None
+
+
+def shrink(data, kind):
+    """Reduce la foto a ~400 px para que pese poco en el móvil."""
+    if Image is None or kind == "image/webp":
+        return data
+    picture = Image.open(BytesIO(data))
+    picture.thumbnail((400, 400))
+    out = BytesIO()
+    if kind == "image/png":
+        picture.save(out, "PNG", optimize=True)
+    else:
+        picture.convert("RGB").save(out, "JPEG", quality=82, optimize=True)
+    return out.getvalue()
 
 
 def text(fragment):
@@ -163,7 +183,7 @@ for model in models:
         continue
     FOLDER.mkdir(parents=True, exist_ok=True)
     path = FOLDER / f"{(model.get('sku') or name_key(model['name'])).lower()}.{extension}"
-    path.write_bytes(data)
+    path.write_bytes(shrink(data, kind))
     model["image"] = path.as_posix()
     saved += 1
     time.sleep(0.2)
