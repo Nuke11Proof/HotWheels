@@ -2,7 +2,7 @@ name: Sondeo Orange Track
 
 "on":
   push:
-    branches: [semanal]
+    branches: [actualizacion-2027]
     paths: ['scripts/sondeo_ot.py', '.github/workflows/sondeo-ot.yml']
 
 permissions:
