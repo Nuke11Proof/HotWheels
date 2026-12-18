@@ -17,7 +17,7 @@ else:
 def text(fragment):
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
 
-body = html[html.find('class="entry-content'):] or html
+body = html
 pos = 0
 for m in re.finditer(r"<(h2|h3|h4)[^>]*>(.*?)</\1>|<table.*?</table>", body, re.S):
     if m.group(1):
