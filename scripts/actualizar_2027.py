@@ -143,6 +143,7 @@ index = {}
 for m in models:
     index[(m["series"], m.get("wave"), name_key(m["name"], "(chase)" in m["name"].lower()))] = m
 added_lines = {}
+collector_names = {name_key(m["name"], "(chase)" in m["name"].lower()) for m in models if m.get("category") == "collector"}
 
 
 def add_line(table):
@@ -158,6 +159,8 @@ def add_line(table):
             name += " (Chase)"
         key = (series, wave, name_key(name, row["chase"]))
         model = index.get(key)
+        if not model and CATEGORY.get(table["h2"]) == "collector" and key[2] in collector_names:
+            continue  # ya está en el catálogo como Collector Edition
         if model:
             if not model.get("image") and row["small"]:
                 model["image"] = row["small"]
@@ -179,6 +182,8 @@ def add_line(table):
             new["sku"] = row["sku"]
         models.append(new)
         index[key] = new
+        if new.get("category") == "collector":
+            collector_names.add(key[2])
         small_by_model[id(new)] = row
         added_lines[series] = added_lines.get(series, 0) + 1
 
