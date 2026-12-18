@@ -1,0 +1,16 @@
+name: Sondeo
+"on":
+  push:
+    branches: [basicos]
+    paths: ['scripts/sondeo_ot.py', '.github/workflows/sondeo-ot.yml']
+permissions:
+  contents: read
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 scripts/sondeo_ot.py
