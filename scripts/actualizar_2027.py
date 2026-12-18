@@ -115,12 +115,21 @@ for table in tables:
         model = by_sku.get(row["sku"] or "") or by_name.get(name_key(row["name"], row["chase"]))
         matched.append(model)
         if model and row["small"]:
-            small_by_model[id(model)] = row
-    template = next((m for m in matched if m), None)
-    if not template:
+            small_by_model.setdefault(id(model), row)
+    hits = [m for m in matched if m]
+    groups = {}
+    for m in hits:
+        groups[(m["series"], m.get("wave"))] = groups.get((m["series"], m.get("wave")), 0) + 1
+    top = max(groups.values()) if groups else 0
+    # Tabla conocida: >=60 % de filas coinciden y >=80 % de ellas son de la misma serie y caja.
+    if len(hits) < 0.6 * len(table["rows"]) or top < 0.8 * len(hits):
         unknown.append(f"{table['h2']} / {table['h3']} ({len(table['rows'])} modelos)")
         continue
+    best = max(groups, key=groups.get)
+    template = next(m for m in hits if (m["series"], m.get("wave")) == best)
     for row, model in zip(table["rows"], matched):
+        if model and (model["series"], model.get("wave")) != best:
+            continue
         if model:
             if not model.get("image") and row["small"]:
                 model["image"] = row["small"]
