@@ -4,6 +4,9 @@ name: Actualizar 2027
   schedule:
     - cron: '23 5 * * 1'   # lunes
   workflow_dispatch:
+  push:
+    branches: [basicos]
+    paths: ['scripts/basicos_2027.py', '.github/workflows/actualizar-2027.yml']
 
 permissions:
   contents: write
@@ -22,6 +25,9 @@ jobs:
 
       - name: Instalar Pillow
         run: python3 -m pip install --quiet --break-system-packages pillow || python3 -m pip install --quiet pillow
+
+      - name: Básicos nuevos desde hwbase
+        run: python3 scripts/basicos_2027.py ${{ github.ref_name != 'main' && '--dry' || '' }}
 
       - name: Actualizar 2027 desde Orange Track
         run: python3 scripts/actualizar_2027.py ${{ github.ref_name != 'main' && '--dry' || '' }}
