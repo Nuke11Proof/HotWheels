@@ -20,7 +20,7 @@ def text(f):
 start = html.find("MASTER LIST of all lines")
 end = html.find("2026 Hot Wheels MASTER LIST", start + 10)
 print("rango", start, end)
-body = html[start:html.find("Extensions", end) + 60000] if end > 0 else html[start:]
+body = html[start:]
 pat = r'<(h[1-6])([^>]*)>(.*?)</\1>|<table.*?</table>|<(p|div)[^>]*\bid="([^"]+)"[^>]*>|<a[^>]*\bid="([^"]+)"|<p[^>]*>\s*<strong>([^<]{3,60})</strong>\s*</p>'
 for m in re.finditer(pat, body, re.S):
     if m.group(1):
