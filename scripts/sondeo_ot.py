@@ -1,34 +1,26 @@
-"""Solo lectura: ¿se pueden leer las webs de los básicos de 2027 desde Actions?"""
-import re, sys, time, urllib.request
+"""Solo lectura: estructura de la lista de básicos 2027 en hwbase.com."""
+import re, time, urllib.request
 from html import unescape
 
-PAGES = [
-    "https://allhotwheels.com/",
-    "https://allhotwheels.com/car/2027/mainline/jny02/84-audi-sport-quattro",
-    "https://allhotwheels.com/cars/2027/mainline",
-    "https://hwbase.com/",
-    "https://hwbase.com/model/84-audi-sport-quattro-2nd-color-jpd60",
-    "https://www.hwcgarage.com/",
-]
-for url in PAGES:
-    print("=====", url)
-    html = None
-    for attempt in range(2):
+def get(url):
+    for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "HotWheelsList/1.0 (uso personal)"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                html = r.read().decode("utf-8", "replace")
-                print("status", r.status, "bytes", len(html))
-            break
+            return urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
         except Exception as error:
-            print("ERROR", str(error)[:120])
-            time.sleep(5)
-    if not html:
-        continue
-    title = re.search(r"<title>(.*?)</title>", html, re.S)
-    print("title", unescape(title.group(1)).strip()[:100] if title else "-")
-    if "One moment" in html or "Just a moment" in html or "captcha" in html.lower():
-        print("POSIBLE BLOQUEO ANTI-BOT")
-    links = sorted(set(re.findall(r'href="([^"]*2027[^"]*)"', html)))
-    print("enlaces con 2027:", len(links), links[:8])
-    print("imagenes:", len(re.findall(r"<img", html)))
+            print("ERROR", url, str(error)[:100]); time.sleep(5)
+
+html = get("https://hwbase.com/mainline/2027/all")
+print("bytes", len(html or ""))
+models = sorted(set(re.findall(r'href="(/model/[^"]+)"', html)))
+print("enlaces /model/:", len(models), models[:3])
+i = html.find("/model/")
+print("CONTEXTO", re.sub(r"\s+", " ", html[max(0, i - 800):i + 1200]))
+print("img", [t[:200] for t in re.findall(r"<img[^>]+>", html)][:4])
+print("robots", (get("https://hwbase.com/robots.txt") or "")[:400].replace("\n", " | "))
+m = get("https://hwbase.com" + models[0]) if models else None
+if m:
+    print("MODELO og:image", re.findall(r'property="og:image" content="([^"]+)"', m))
+    print("MODELO imgs", [t[:200] for t in re.findall(r"<img[^>]+>", m)][:4])
+    t = re.search(r"<h1[^>]*>(.*?)</h1>", m, re.S)
+    print("MODELO h1", re.sub(r"<[^>]+>", " ", t.group(1)).strip() if t else None)
